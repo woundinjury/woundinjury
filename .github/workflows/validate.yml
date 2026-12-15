@@ -1,0 +1,56 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.js'
+      - '**/*.md'
+      - '**/*.svg'
+      - 'package.json'
+      - '.github/**'
+      - '.gitignore'
+      - '.editorconfig'
+      - 'LICENSE'
+  pull_request:
+    paths:
+      - '**/*.js'
+      - '**/*.md'
+      - '**/*.svg'
+      - 'package.json'
+      - '.github/**'
+      - '.gitignore'
+      - '.editorconfig'
+      - 'LICENSE'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: lts/*
+
+      - name: Validate JavaScript syntax
+        run: node scripts/check-repo.js syntax
+
+      - name: Check repository integrity
+        run: node scripts/check-repo.js structure links svg secrets
+
+      - name: Run tests
+        run: npm test

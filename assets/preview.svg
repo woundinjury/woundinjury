@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" width="720" height="456" role="img" aria-labelledby="t d">
+  <title id="t">node hello-world.js, sample output</title>
+  <desc id="d">A dark terminal card showing the environment report printed by experiments/javascript/hello-world.js on Android with Termux.</desc>
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  </style>
+  <rect width="720" height="456" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="719" height="455" fill="none" stroke="#1f1f1f"/>
+  <text class="m" x="48" y="46" font-size="16" fill="#8a8a8a">~/woundinjury/experiments/javascript</text>
+  <line x1="0" y1="66" x2="720" y2="66" stroke="#1f1f1f"/>
+  <rect x="48" y="86" width="3" height="22" fill="#b8262b"/>
+  <text class="m" x="64" y="104" font-size="18" fill="#e8e8e8">$ node hello-world.js</text>
+  <text class="m" x="48" y="148" font-size="18" fill="#e8e8e8">hello, world.</text>
+  <text class="m" x="48" y="176" font-size="18" fill="#8a8a8a">woundinjury — made by <tspan fill="#b8262b">w.</tspan></text>
+  <text class="m" x="69.6" y="216" font-size="18" fill="#8a8a8a">node</text>
+  <text class="m" x="177.6" y="216" font-size="18" fill="#e8e8e8">v22.12.0</text>
+  <text class="m" x="69.6" y="244" font-size="18" fill="#8a8a8a">platform</text>
+  <text class="m" x="177.6" y="244" font-size="18" fill="#e8e8e8">android (arm64)</text>
+  <text class="m" x="69.6" y="272" font-size="18" fill="#8a8a8a">termux</text>
+  <text class="m" x="177.6" y="272" font-size="18" fill="#e8e8e8">yes</text>
+  <text class="m" x="69.6" y="300" font-size="18" fill="#8a8a8a">shell</text>
+  <text class="m" x="177.6" y="300" font-size="18" fill="#e8e8e8">bash</text>
+  <text class="m" x="69.6" y="328" font-size="18" fill="#8a8a8a">cpus</text>
+  <text class="m" x="177.6" y="328" font-size="18" fill="#e8e8e8">8</text>
+  <text class="m" x="69.6" y="356" font-size="18" fill="#8a8a8a">memory</text>
+  <text class="m" x="177.6" y="356" font-size="18" fill="#e8e8e8">7.2 GiB</text>
+  <text class="m" x="69.6" y="384" font-size="18" fill="#8a8a8a">uptime</text>
+  <text class="m" x="177.6" y="384" font-size="18" fill="#e8e8e8">3h 12m</text>
+  <line x1="0" y1="412" x2="720" y2="412" stroke="#1f1f1f"/>
+  <text class="m" x="48" y="440" font-size="14" fill="#8a8a8a">sample output</text>
+</svg>

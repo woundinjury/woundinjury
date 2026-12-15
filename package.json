@@ -1,0 +1,16 @@
+{
+  "name": "woundinjury",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A personal space for experiments, code, development and continuous learning.",
+  "license": "MIT",
+  "author": "woundinjury",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "hello": "node experiments/javascript/hello-world.js",
+    "test": "node --test experiments/javascript/hello-world.test.js",
+    "check": "node scripts/check-repo.js"
+  }
+}

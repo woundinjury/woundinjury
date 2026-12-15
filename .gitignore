@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs
+*.log
+npm-debug.log*
+
+# generated files
+coverage/
+.cache/
+*.tmp
+
+# operating system
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/
+.idea/
+*.swp
