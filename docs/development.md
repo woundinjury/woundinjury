@@ -107,5 +107,5 @@ If the repository is named exactly like your GitHub username, its README is show
 After the first push:
 
 1. Replace the contact placeholders in `README.md`.
-2. Enable private vulnerability reporting under **Settings**, **Code security**, so the link in `SECURITY.md` works.
+2. Enable private vulnerability reporting under **Settings**, **Advanced Security**, so the link in `SECURITY.md` works.
 3. Check the **Actions** tab to confirm that `validate` passes.
