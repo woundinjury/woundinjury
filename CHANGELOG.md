@@ -7,6 +7,7 @@ As mudanças importantes deste projeto são registradas aqui. O formato segue [K
 ### Alterado
 
 - Traduzidos para português o README, a documentação, os modelos de issue e a interface de linha de comando.
+- Validação contínua habilitada em pushes para todas as branches.
 
 ## [0.1.0] - 2026-12-15
 
