@@ -1,40 +1,42 @@
-# About
+# Sobre
 
 <p align="center">
-  <img src="../assets/logo.svg" alt="woundinjury, made by w." width="440">
+  <img src="../assets/logo.svg" alt="woundinjury, feito por w." width="440">
 </p>
 
-woundinjury is the name I build under, signed *made by w.* It is a personal workspace for experiments, code, development and continuous learning, kept in the open as a repository.
+Woundinjury é o nome usado nos projetos assinados *feito por w.* É um espaço pessoal para experimentos, código, desenvolvimento e aprendizado contínuo.
 
-## What it is and what it is not
+## O que é
 
-It is a record of learning: small programs, notes and tools, written on Android in Termux, mostly in JavaScript and Bash. It is not a professional portfolio, and it makes no claims about experience, expertise or credentials.
+Este repositório registra o aprendizado: pequenos programas, notas e ferramentas escritos no Android com Termux, principalmente em JavaScript e Bash.
 
-## Profile
+Não é um portfólio profissional e não apresenta qualificações ou experiência que não existam.
 
-- **Language:** JavaScript
-- **Runtime:** Node.js
-- **Shell:** Bash
-- **Environment:** Android / Termux
-- **Interests:** Linux, command-line tools, automation, software development
+## Tecnologias
 
-## Principles
+- **linguagem:** JavaScript
+- **executável:** Node.js
+- **shell:** Bash
+- **ambiente:** Android / Termux
+- **interesses:** Linux, linha de comando, automação e desenvolvimento de software
 
-- Build small things, and finish them.
-- Prefer the standard library to a dependency.
-- Write the documentation for the code that exists, not the code I hope to write.
-- Keep the repository quiet: no badges for show, no animation, no filler.
+## Princípios
 
-## Visual language
+- Fazer coisas pequenas e concluí-las.
+- Preferir a biblioteca padrão a uma dependência.
+- Documentar o código existente, não uma ideia futura.
+- Manter o repositório simples: sem animações ou elementos decorativos desnecessários.
 
-Dark, minimal and understated. One accent colour, used sparingly.
+## Identidade visual
 
-| Role | Hex |
-| ---- | --- |
-| Background | `#0a0a0a` |
-| Border | `#1f1f1f` |
-| Text | `#e8e8e8` |
-| Secondary text | `#8a8a8a` |
-| Accent, deep red | `#b8262b` |
+Visual escuro e minimalista, com uma única cor de destaque.
 
-Type is a system monospace stack for the wordmark and code, paired with a clean system sans-serif for descriptive text. The logo mark is a lowercase *w* whose last stroke is red. The assets are in [`assets/`](../assets).
+| Elemento | Cor |
+| --- | --- |
+| Fundo | `#0a0a0a` |
+| Borda | `#1f1f1f` |
+| Texto | `#e8e8e8` |
+| Texto secundário | `#8a8a8a` |
+| Destaque vermelho | `#b8262b` |
+
+A marca usa uma fonte monospace e o nome aparece em minúsculas. O *w* tem o último traço em vermelho.

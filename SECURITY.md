@@ -1,27 +1,21 @@
-# Security Policy
+# Política de segurança
 
-## Supported versions
+## Versões com suporte
 
-Only the latest release of this repository receives fixes.
+Somente a versão mais recente recebe correções.
 
-| Version | Supported |
-| ------- | --------- |
-| 0.1.x   | yes       |
+| Versão | Suporte |
+| --- | --- |
+| 0.1.x | Sim |
 
-## Reporting a vulnerability
+## Reportar uma vulnerabilidade
 
-Please do not open a public issue for security problems.
+Não abra uma issue pública para problemas de segurança.
 
-Use GitHub's private vulnerability reporting: open the **Security** tab of this repository and choose **Report a vulnerability**. If that option is not available, use the contact method in the [README](README.md).
+Use a comunicação privada de vulnerabilidades na aba **Segurança** deste repositório. Se essa opção não estiver disponível, use o contato do [README](README.md).
 
-Include what you found, where it is, and how to reproduce it. Do not include real secrets in your report.
+Informe o que encontrou, onde ocorre e como reproduzir. Não inclua segredos reais.
 
-This is a personal project maintained in spare time. I aim to acknowledge reports within 7 days and will keep you updated as I work on a fix.
+## Escopo
 
-## Scope
-
-This repository contains documentation, SVG assets and small Node.js scripts. It runs no services, stores no user data and has no dependencies. Relevant reports include:
-
-- a script that can be made to execute unintended commands or read or write outside the repository
-- a GitHub Actions workflow with permissions broader than it needs
-- secrets or personal data committed by mistake
+O repositório contém documentação, imagens SVG e pequenos scripts Node.js. Não oferece serviços, não guarda dados de usuários e não usa dependências.

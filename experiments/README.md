@@ -1,18 +1,16 @@
-# experiments
+# Experimentos
 
-Small, self-contained programs written to learn something. They are not products, and they may be rough.
+Programas pequenos e independentes escritos para aprender algo. Não são produtos.
 
-## Conventions
+## Convenções
 
-- One folder per language: `javascript/`, and later `bash/` or others.
-- Each experiment is a single file or a small folder that runs on its own.
-- Each file starts with a comment that says what it does and how to run it.
-- No dependencies unless the experiment is about the dependency.
+- Uma pasta por linguagem.
+- Cada experimento deve funcionar sozinho.
+- O código principal começa com um comentário sobre finalidade e uso.
+- Não usar dependências, exceto quando isso fizer parte do experimento.
 
-## Index
+## Índice
 
-| Experiment | What it does |
-| ---------- | ------------ |
-| [`javascript/hello-world.js`](javascript/hello-world.js) | Prints a report about the environment it runs in: Node.js version, platform, Termux, shell, CPUs, memory and uptime. Tested by [`hello-world.test.js`](javascript/hello-world.test.js). |
-
-Run it with `node experiments/javascript/hello-world.js`. Options are described in [docs/development.md](../docs/development.md).
+| Experimento | Finalidade |
+| --- | --- |
+| [`javascript/hello-world.js`](javascript/hello-world.js) | Mostra Node.js, plataforma, Termux, shell, CPUs, memória e tempo ativo. Tem testes em [`hello-world.test.js`](javascript/hello-world.test.js). |

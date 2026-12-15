@@ -1,31 +1,27 @@
-# Roadmap
+# Próximos passos
 
-These are intentions, not commitments. Order and scope will change as I learn.
+Estes são objetivos de aprendizado, não compromissos.
 
-## Learning
+## Aprendizado
 
-- [ ] Node.js core modules: `fs`, `path`, `child_process`, streams
-- [ ] Bash scripting beyond one-liners: functions, arguments, error handling
-- [ ] Git workflow: branches, rebasing, clean history
-- [ ] Linux fundamentals: processes, permissions, the filesystem
-- [ ] Writing small command-line tools that other people can use
-- [ ] Automation: scheduled tasks and scripted workflows on Termux
+- [ ] Módulos principais do Node.js: `fs`, `path`, `child_process` e streams
+- [ ] Bash: funções, argumentos e tratamento de erros
+- [ ] Git: branches, rebase e histórico organizado
+- [ ] Linux: processos, permissões e sistema de arquivos
+- [ ] Pequenas ferramentas de linha de comando
+- [ ] Automação no Termux
 
-## Repository
+## Repositório
 
-### 0.1.0 (released)
+### 0.1.0
 
-- [x] Identity: README, logo, banner and documentation
-- [x] First experiment with tests
-- [x] Validation workflow and local checks
+- [x] Identidade e README
+- [x] Logo, banner e documentação
+- [x] Primeiro experimento com testes
+- [x] Verificações locais e integração contínua
 
-### Next
+### Depois
 
-- [ ] More experiments, each documented in [`experiments/`](../experiments/README.md)
-- [ ] A Bash experiment alongside the JavaScript one
-- [ ] The first real project in [`projects/`](../projects/README.md)
-
-### Later
-
-- [ ] A small command-line tool with its own documentation and tests
-- [ ] Automation scripts in [`scripts/`](../scripts/README.md) that I actually use day to day
+- [ ] Mais experimentos documentados
+- [ ] Um experimento em Bash
+- [ ] O primeiro projeto completo

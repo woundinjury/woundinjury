@@ -1,25 +1,23 @@
-# Code of Conduct
+# Código de Conduta
 
-This is a small personal repository. The rule is simple: be respectful, and keep the space useful for learning.
+Este é um espaço pequeno de aprendizado. O comportamento esperado é respeito e colaboração.
 
-## Expected behavior
+## Comportamentos esperados
 
-- Be kind and patient, especially with people who are still learning.
-- Give feedback on the work, not the person.
-- Accept that people have different experience levels and different ways of working.
-- Assume good faith, and say so when something is unclear instead of guessing.
+- Seja gentil e paciente.
+- Critique o trabalho, não a pessoa.
+- Considere diferentes níveis de experiência.
+- Assuma boa intenção e peça esclarecimentos quando algo estiver ambíguo.
 
-## Unacceptable behavior
+## Comportamentos não aceitáveis
 
-- Harassment, insults, threats or discriminatory language.
-- Publishing someone else's private information.
-- Spam, or content unrelated to the repository.
-- Anything else that a reasonable person would call hostile in a professional setting.
+- Assédio, insultos, ameaças ou discriminação.
+- Divulgação de informações privadas.
+- Spam ou conteúdo fora do propósito do repositório.
+- Conduta hostil em um contexto profissional.
 
-## Scope
+## Aplicação
 
-This applies to issues, pull requests, discussions and any other space connected to this repository.
+Estas regras valem para issues, pull requests, discussões e demais espaços relacionados ao repositório.
 
-## Enforcement
-
-The maintainer may edit or remove comments, close issues and pull requests, and block people who break these rules. To report a problem, use the contact method listed in the [README](README.md). If you need to report someone privately and no contact is listed yet, open a minimal issue asking for a private channel, without including details.
+O mantenedor pode editar ou remover conteúdo, fechar conversas e bloquear participantes que violem estas regras.
