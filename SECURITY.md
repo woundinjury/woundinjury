@@ -1,27 +1,27 @@
-# Security Policy
+# Política de segurança
 
-## Supported versions
+## Versões com suporte
 
-Only the latest release of this repository receives fixes.
+Apenas a versão mais recente deste repositório recebe correções.
 
-| Version | Supported |
+| Versão | Com suporte |
 | ------- | --------- |
 | 0.1.x   | yes       |
 
-## Reporting a vulnerability
+## Como relatar uma vulnerabilidade
 
-Please do not open a public issue for security problems.
+Não abra uma issue pública para relatar problemas de segurança.
 
-Use GitHub's private vulnerability reporting: open the **Security** tab of this repository and choose **Report a vulnerability**. If that option is not available, use the contact method in the [README](README.md).
+Use o recurso privado de relato de vulnerabilidades do GitHub: abra a aba **Security** deste repositório e escolha **Report a vulnerability**. Se essa opção não estiver disponível, use o contato indicado no [README](README.md).
 
-Include what you found, where it is, and how to reproduce it. Do not include real secrets in your report.
+Inclua o que encontrou, onde está e como reproduzir o problema. Não inclua segredos reais no relato.
 
-This is a personal project maintained in spare time. I aim to acknowledge reports within 7 days and will keep you updated as I work on a fix.
+Este é um projeto pessoal, mantido nas horas livres. Pretendo confirmar o recebimento dos relatos em até 7 dias e manter você informado enquanto trabalho em uma correção.
 
-## Scope
+## Escopo
 
-This repository contains documentation, SVG assets and small Node.js scripts. It runs no services, stores no user data and has no dependencies. Relevant reports include:
+Este repositório contém documentação, arquivos SVG e pequenos scripts Node.js. Não executa serviços, não armazena dados de usuários e não tem dependências. São relevantes relatos sobre:
 
-- a script that can be made to execute unintended commands or read or write outside the repository
-- a GitHub Actions workflow with permissions broader than it needs
-- secrets or personal data committed by mistake
+- scripts que possam ser induzidos a executar comandos não intencionais ou ler e gravar fora do repositório
+- fluxos do GitHub Actions com permissões além do necessário
+- segredos ou dados pessoais enviados por engano

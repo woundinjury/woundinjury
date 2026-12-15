@@ -3,16 +3,16 @@
 
 /**
  * check-repo.js
- * woundinjury, made by w.
+ * woundinjury, feito por w.
  *
- * Basic integrity checks for this repository. No dependencies.
+ * Verificações básicas de integridade deste repositório. Sem dependências.
  *
- * Usage:
- *   node scripts/check-repo.js                run every check
- *   node scripts/check-repo.js syntax links   run only the named checks
+ * Uso:
+ *   node scripts/check-repo.js                executa todas as verificações
+ *   node scripts/check-repo.js syntax links   executa apenas as indicadas
  *
- * Checks: syntax, structure, links, svg, secrets
- * Exit codes: 0 all checks passed, 1 a check failed, 2 invalid usage.
+ * Verificações: syntax, structure, links, svg, secrets
+ * Códigos de saída: 0 todas passaram, 1 alguma falhou, 2 uso inválido.
  */
 
 const fs = require('node:fs');
@@ -51,14 +51,14 @@ const REQUIRED_FILES = [
 ];
 
 const SECRET_PATTERNS = [
-  ['GitHub token', /\bgh[pousr]_[A-Za-z0-9]{36,}\b/],
-  ['GitHub fine-grained token', /\bgithub_pat_[A-Za-z0-9_]{22,}\b/],
-  ['AWS access key id', /\bAKIA[0-9A-Z]{16}\b/],
-  ['private key block', /-----BEGIN [A-Z ]*PRIVATE KEY-----/],
-  ['hard-coded credential', /\b(?:api[_-]?key|secret|token|password)\s*[:=]\s*['"][^'"\s]{8,}['"]/i],
+  ['token do GitHub', /\bgh[pousr]_[A-Za-z0-9]{36,}\b/],
+  ['token granular do GitHub', /\bgithub_pat_[A-Za-z0-9_]{22,}\b/],
+  ['chave de acesso da AWS', /\bAKIA[0-9A-Z]{16}\b/],
+  ['bloco de chave privada', /-----BEGIN [A-Z ]*PRIVATE KEY-----/],
+  ['credencial fixa no código', /\b(?:api[_-]?key|secret|token|password)\s*[:=]\s*['"][^'"\s]{8,}['"]/i],
 ];
 
-/** List every file in the repository as a posix-style relative path. */
+/** Lista todos os arquivos do repositório como caminhos relativos no formato POSIX. */
 function walk(dir = ROOT) {
   const files = [];
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -79,11 +79,11 @@ function read(file) {
 function checkSyntax(files) {
   const problems = [];
   const scripts = files.filter((file) => /\.(?:c|m)?js$/.test(file));
-  if (scripts.length === 0) problems.push('no JavaScript files found');
+  if (scripts.length === 0) problems.push('nenhum arquivo JavaScript encontrado');
   for (const file of scripts) {
     const result = spawnSync(process.execPath, ['--check', path.join(ROOT, file)], { encoding: 'utf8' });
     if (result.status !== 0) {
-      const detail = (result.stderr || 'node --check failed').trim().split('\n').slice(0, 4).join(' | ');
+      const detail = (result.stderr || 'node --check falhou').trim().split('\n').slice(0, 4).join(' | ');
       problems.push(`${file}: ${detail}`);
     }
   }
@@ -95,22 +95,22 @@ function checkStructure(files) {
   const present = new Set(files);
 
   for (const required of REQUIRED_FILES) {
-    if (!present.has(required)) problems.push(`missing required file: ${required}`);
+    if (!present.has(required)) problems.push(`arquivo obrigatório ausente: ${required}`);
   }
 
   for (const file of files) {
     const name = path.posix.basename(file);
     const isEnvFile = name === '.env' || (name.startsWith('.env.') && name !== '.env.example');
-    if (isEnvFile) problems.push(`environment file must not be committed: ${file}`);
-    if (name.endsWith('.log') || name === '.DS_Store') problems.push(`temporary file must not be committed: ${file}`);
+    if (isEnvFile) problems.push(`arquivo de ambiente não deve ser enviado: ${file}`);
+    if (name.endsWith('.log') || name === '.DS_Store') problems.push(`arquivo temporário não deve ser enviado: ${file}`);
   }
 
   if (present.has('package.json')) {
     try {
       const pkg = JSON.parse(read('package.json'));
-      if (pkg.dependencies || pkg.devDependencies) problems.push('package.json declares dependencies; this repository is dependency-free');
+      if (pkg.dependencies || pkg.devDependencies) problems.push('package.json declara dependências; este repositório não usa dependências');
     } catch (error) {
-      problems.push(`package.json is not valid JSON: ${error.message}`);
+      problems.push(`package.json não contém JSON válido: ${error.message}`);
     }
   }
 
@@ -140,16 +140,16 @@ function checkLinks(files) {
         ? path.join(ROOT, clean)
         : path.resolve(ROOT, path.dirname(file), clean);
       if (resolved !== ROOT && !resolved.startsWith(ROOT + path.sep)) {
-        problems.push(`${file}: link leaves the repository: ${target}`);
+        problems.push(`${file}: o link aponta para fora do repositório: ${target}`);
       } else if (!fs.existsSync(resolved)) {
-        problems.push(`${file}: broken relative link: ${target}`);
+        problems.push(`${file}: link relativo inválido: ${target}`);
       }
     }
   }
   return problems;
 }
 
-/** A small well-formedness check: balanced tags, one root, escaped ampersands. */
+/** Verifica a estrutura básica: tags balanceadas, um elemento raiz e "e" comercial escapado. */
 function xmlProblems(source) {
   const problems = [];
   const text = source
@@ -165,13 +165,13 @@ function xmlProblems(source) {
     if (closing) {
       const open = stack.pop();
       if (open !== name) {
-        problems.push(`mismatched </${name}> (expected </${open ?? 'nothing'}>)`);
+        problems.push(`tag </${name}> incompatível (era esperado </${open ?? 'nenhuma'}>)`);
         return problems;
       }
     } else {
       if (stack.length === 0) {
         if (root !== null) {
-          problems.push('more than one root element');
+          problems.push('há mais de um elemento raiz');
           return problems;
         }
         root = name;
@@ -180,9 +180,9 @@ function xmlProblems(source) {
     }
   }
 
-  if (stack.length > 0) problems.push(`unclosed <${stack[stack.length - 1]}>`);
-  if (root !== 'svg') problems.push('root element is not <svg>');
-  if (/&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)/.test(text)) problems.push('unescaped "&"');
+  if (stack.length > 0) problems.push(`tag <${stack[stack.length - 1]}> não foi fechada`);
+  if (root !== 'svg') problems.push('o elemento raiz não é <svg>');
+  if (/&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)/.test(text)) problems.push('"&" não escapado');
   return problems;
 }
 
@@ -192,13 +192,13 @@ function checkSvg(files) {
     const source = read(file);
     const add = (message) => problems.push(`${file}: ${message}`);
 
-    if (Buffer.byteLength(source) > MAX_SVG_BYTES) add(`larger than ${MAX_SVG_BYTES / 1024} KB`);
+    if (Buffer.byteLength(source) > MAX_SVG_BYTES) add(`maior que ${MAX_SVG_BYTES / 1024} KB`);
     for (const message of xmlProblems(source)) add(message);
-    if (!/<svg\b[^>]*\sxmlns="http:\/\/www\.w3\.org\/2000\/svg"/.test(source)) add('missing the SVG xmlns declaration');
-    if (!/<svg\b[^>]*\sviewBox="/.test(source)) add('missing viewBox');
-    if (!/<title\b/.test(source)) add('missing <title> (accessibility)');
-    if (/<script\b/i.test(source) || /\son[a-z]+\s*=/i.test(source)) add('contains script or event handlers');
-    if (/(?:href|src)\s*=\s*["']https?:/i.test(source) || /url\(\s*["']?https?:/i.test(source)) add('references an external resource');
+    if (!/<svg\b[^>]*\sxmlns="http:\/\/www\.w3\.org\/2000\/svg"/.test(source)) add('declaração xmlns do SVG ausente');
+    if (!/<svg\b[^>]*\sviewBox="/.test(source)) add('viewBox ausente');
+    if (!/<title\b/.test(source)) add('<title> ausente (acessibilidade)');
+    if (/<script\b/i.test(source) || /\son[a-z]+\s*=/i.test(source)) add('contém script ou manipuladores de eventos');
+    if (/(?:href|src)\s*=\s*["']https?:/i.test(source) || /url\(\s*["']?https?:/i.test(source)) add('faz referência a um recurso externo');
   }
   return problems;
 }
@@ -209,7 +209,7 @@ function checkSecrets(files) {
     const source = fs.readFileSync(path.join(ROOT, file), 'utf8');
     if (source.includes('\0')) continue;
     for (const [label, pattern] of SECRET_PATTERNS) {
-      if (pattern.test(source)) problems.push(`${file}: possible ${label}`);
+      if (pattern.test(source)) problems.push(`${file}: possível ${label}`);
     }
   }
   return problems;
@@ -227,8 +227,8 @@ function main(argv = process.argv.slice(2)) {
   const names = argv.length > 0 ? argv : Object.keys(CHECKS);
   const unknown = names.filter((name) => !Object.hasOwn(CHECKS, name));
   if (unknown.length > 0) {
-    console.error(`error: unknown check: ${unknown.join(', ')}`);
-    console.error(`available checks: ${Object.keys(CHECKS).join(', ')}`);
+    console.error(`erro: verificação desconhecida: ${unknown.join(', ')}`);
+    console.error(`verificações disponíveis: ${Object.keys(CHECKS).join(', ')}`);
     return 2;
   }
 
@@ -240,7 +240,7 @@ function main(argv = process.argv.slice(2)) {
       console.log(`ok    ${name}`);
     } else {
       failed = true;
-      console.log(`fail  ${name}`);
+      console.log(`falha ${name}`);
       for (const problem of problems) console.log(`        ${problem}`);
     }
   }
@@ -251,7 +251,7 @@ if (require.main === module) {
   try {
     process.exitCode = main();
   } catch (error) {
-    console.error(`unexpected error: ${error.message}`);
+    console.error(`erro inesperado: ${error.message}`);
     process.exitCode = 1;
   }
 }

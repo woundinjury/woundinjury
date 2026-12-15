@@ -1,7 +1,7 @@
-# projects
+# Projetos
 
-Finished or actively maintained work lives here, one folder per project.
+Projetos concluídos ou em manutenção ativa ficam aqui, cada um em sua própria pasta.
 
-An experiment moves here from [`experiments/`](../experiments/README.md) when it has a clear purpose, its own README, and is something I intend to keep working on.
+Um experimento passa de [`experiments/`](../experiments/README.md) para cá quando tem um objetivo claro, um README próprio e é algo que pretendo continuar desenvolvendo.
 
-There are no projects yet.
+Ainda não há projetos.

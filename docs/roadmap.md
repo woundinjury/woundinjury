@@ -1,31 +1,31 @@
-# Roadmap
+# Roteiro
 
-These are intentions, not commitments. Order and scope will change as I learn.
+Estas são intenções, não compromissos. A ordem e o escopo podem mudar conforme eu aprendo.
 
-## Learning
+## Aprendizado
 
-- [ ] Node.js core modules: `fs`, `path`, `child_process`, streams
-- [ ] Bash scripting beyond one-liners: functions, arguments, error handling
-- [ ] Git workflow: branches, rebasing, clean history
-- [ ] Linux fundamentals: processes, permissions, the filesystem
-- [ ] Writing small command-line tools that other people can use
-- [ ] Automation: scheduled tasks and scripted workflows on Termux
+- [ ] Módulos principais do Node.js: `fs`, `path`, `child_process` e streams
+- [ ] Scripts Bash além de comandos de uma linha: funções, argumentos e tratamento de erros
+- [ ] Fluxo de trabalho com Git: branches, rebase e histórico organizado
+- [ ] Fundamentos de Linux: processos, permissões e sistema de arquivos
+- [ ] Criar pequenas ferramentas de linha de comando que outras pessoas possam usar
+- [ ] Automação: tarefas agendadas e fluxos de trabalho com scripts no Termux
 
-## Repository
+## Repositório
 
-### 0.1.0 (released)
+### 0.1.0 (lançado)
 
-- [x] Identity: README, logo, banner and documentation
-- [x] First experiment with tests
-- [x] Validation workflow and local checks
+- [x] Identidade: README, logotipo, banner e documentação
+- [x] Primeiro experimento com testes
+- [x] Fluxo de validação e verificações locais
 
-### Next
+### Próximos passos
 
-- [ ] More experiments, each documented in [`experiments/`](../experiments/README.md)
-- [ ] A Bash experiment alongside the JavaScript one
-- [ ] The first real project in [`projects/`](../projects/README.md)
+- [ ] Mais experimentos, cada um documentado em [`experiments/`](../experiments/README.md)
+- [ ] Um experimento em Bash além do experimento em JavaScript
+- [ ] O primeiro projeto em [`projects/`](../projects/README.md)
 
-### Later
+### Mais adiante
 
-- [ ] A small command-line tool with its own documentation and tests
-- [ ] Automation scripts in [`scripts/`](../scripts/README.md) that I actually use day to day
+- [ ] Uma pequena ferramenta de linha de comando com documentação e testes próprios
+- [ ] Scripts de automação em [`scripts/`](../scripts/README.md) que eu use no dia a dia

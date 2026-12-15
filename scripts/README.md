@@ -1,22 +1,22 @@
-# scripts
+# Scripts
 
-Maintenance tooling for this repository. Plain Node.js, no dependencies.
+Ferramentas de manutenção deste repositório, feitas em Node.js puro e sem dependências.
 
 ## check-repo.js
 
-Runs the integrity checks that CI runs, so problems can be found locally first.
+Executa localmente as mesmas verificações de integridade da integração contínua, para encontrar problemas antes.
 
 ```sh
-node scripts/check-repo.js                run every check
-node scripts/check-repo.js syntax links   run only the named checks
+node scripts/check-repo.js                executa todas as verificações
+node scripts/check-repo.js syntax links   executa apenas as verificações indicadas
 ```
 
-| Check | What it verifies |
+| Verificação | O que confere |
 | ----- | ---------------- |
-| `syntax` | Every `.js`, `.cjs` and `.mjs` file passes `node --check`. |
-| `structure` | Required files exist, no `.env` or log files are committed, and `package.json` is valid JSON with no dependencies. |
-| `links` | Relative links and image references in Markdown files point to files that exist. |
-| `svg` | SVG files are well-formed, small, declare a namespace, `viewBox` and `<title>`, and contain no scripts or external resources. |
-| `secrets` | No file matches common token, key or hard-coded credential patterns. |
+| `syntax` | Todos os arquivos `.js`, `.cjs` e `.mjs` passam na verificação `node --check`. |
+| `structure` | Os arquivos obrigatórios existem, nenhum arquivo `.env` ou de log foi enviado e `package.json` é um JSON válido sem dependências. |
+| `links` | Links relativos e imagens em arquivos Markdown apontam para arquivos existentes. |
+| `svg` | Os SVGs são bem formados, pequenos, declaram namespace, `viewBox` e `<title>`, e não contêm scripts nem recursos externos. |
+| `secrets` | Nenhum arquivo corresponde a padrões comuns de tokens, chaves ou credenciais embutidas. |
 
-The exit code is `0` when everything passes, `1` when a check fails and `2` for invalid usage. `npm run check` runs the same script.
+O código de saída é `0` quando tudo passa, `1` quando uma verificação falha e `2` para uso inválido. `npm run check` executa o mesmo script.

@@ -1,13 +1,13 @@
-# Development
+# Desenvolvimento
 
-## Requirements
+## Requisitos
 
-- Node.js 18 or newer
+- Node.js 18 ou mais recente
 - Git
 
-The repository has no dependencies, so there is nothing to install beyond Node.js.
+O repositório não tem dependências; basta instalar o Node.js.
 
-## Termux setup
+## Configuração do Termux
 
 ```sh
 pkg update && pkg upgrade
@@ -15,7 +15,7 @@ pkg install nodejs git
 node --version
 ```
 
-If you downloaded this repository as a zip, extract it into Termux's home directory. Run `termux-setup-storage` once to give Termux access to your downloads, then:
+Se você baixou este repositório como arquivo ZIP, extraia-o no diretório pessoal do Termux. Execute `termux-setup-storage` uma vez para permitir que o Termux acesse seus downloads e, em seguida:
 
 ```sh
 pkg install unzip
@@ -23,89 +23,91 @@ unzip ~/storage/downloads/woundinjury.zip -d ~
 cd ~/woundinjury
 ```
 
-## Run the example
+## Executar o exemplo
 
 ```sh
 node experiments/javascript/hello-world.js
 ```
 
-The output looks like this, with values from your own device:
+O resultado será semelhante a este, com os valores do seu dispositivo:
 
 ```text
-hello, world.
-woundinjury — made by w.
+olá, mundo.
+woundinjury — feito por w.
 
-  node      v22.12.0
-  platform  android (arm64)
-  termux    yes
-  shell     bash
-  cpus      8
-  memory    7.2 GiB
-  uptime    3h 12m
+  Node.js      v22.12.0
+  plataforma   android (arm64)
+  Termux       sim
+  shell        bash
+  CPUs         8
+  memória      7.2 GiB
+  tempo ativo  3h 12min
 ```
 
-Options:
+Opções:
 
-| Option | Effect |
+| Opção | Efeito |
 | ------ | ------ |
-| `--json` | Print the same data as JSON. |
-| `-h`, `--help` | Show usage. |
+| `--json` | Exibe os mesmos dados em JSON. |
+| `-h`, `--help` | Exibe as instruções de uso. |
 
-Exit codes: `0` success, `1` unexpected error, `2` invalid usage, such as an unknown option.
+O formato JSON mantém os nomes dos campos em inglês para preservar a compatibilidade com scripts.
 
-Some system calls fail on Android. The script reads each one defensively and prints `unknown` instead of crashing.
+Códigos de saída: `0` sucesso, `1` erro inesperado, `2` uso inválido, como uma opção desconhecida.
 
-## Test and check
+Algumas chamadas do sistema podem falhar no Android. O script trata cada uma delas e exibe `desconhecido` em vez de encerrar com erro.
+
+## Testes e verificações
 
 ```sh
-npm test         # unit tests for the example, using node:test
-npm run check    # syntax, structure, links, SVGs, secrets
+npm test         # testes do exemplo com node:test
+npm run check    # sintaxe, estrutura, links, SVGs e segredos
 ```
 
-You can also run the scripts directly: `node --test experiments/javascript/hello-world.test.js` and `node scripts/check-repo.js`. The checks are described in [scripts/README.md](../scripts/README.md).
+Você também pode executar os comandos diretamente: `node --test experiments/javascript/hello-world.test.js` e `node scripts/check-repo.js`. As verificações estão descritas em [scripts/README.md](../scripts/README.md).
 
-## Continuous integration
+## Integração contínua
 
-`.github/workflows/validate.yml` runs on pushes to `main` and on pull requests that touch JavaScript, Markdown, SVG, `package.json`, `.github/`, `.gitignore`, `.editorconfig` or `LICENSE`. It has read-only permissions and runs three steps:
+`.github/workflows/validate.yml` é executado em pushes para qualquer branch e em pull requests que alterem JavaScript, Markdown, SVG, `package.json`, `.github/`, `.gitignore`, `.editorconfig` ou `LICENSE`. Tem permissões somente de leitura e executa três etapas:
 
-1. JavaScript syntax check
-2. Repository integrity checks (structure, links, SVG, secrets)
-3. Unit tests
+1. Verificação da sintaxe JavaScript
+2. Verificações de integridade do repositório (estrutura, links, SVGs e segredos)
+3. Testes unitários
 
-Dependabot opens a monthly pull request when a GitHub Action has a new version.
+O Dependabot abre um pull request mensal quando há uma nova versão de uma GitHub Action.
 
-## Repository layout
+## Estrutura do repositório
 
-| Path | Purpose |
+| Caminho | Finalidade |
 | ---- | ------- |
-| `README.md` | Profile and entry point. |
-| `docs/` | About, roadmap and this guide. |
-| `assets/` | Logo, banner and terminal preview (SVG). |
-| `experiments/` | Small programs written to learn. |
-| `projects/` | Work that has grown beyond an experiment. |
-| `scripts/` | Repository tooling, including `check-repo.js`. |
-| `.github/` | Workflow, Dependabot config and issue templates. |
+| `README.md` | Perfil e ponto de entrada. |
+| `docs/` | Sobre, roteiro e este guia. |
+| `assets/` | Logotipo, banner e prévia de terminal (SVG). |
+| `experiments/` | Pequenos programas feitos para aprender. |
+| `projects/` | Projetos que cresceram além da fase de experimento. |
+| `scripts/` | Ferramentas do repositório, incluindo `check-repo.js`. |
+| `.github/` | Fluxo de trabalho, configuração do Dependabot e modelos de issue. |
 
-## Publishing to GitHub
+## Publicar no GitHub
 
-Create an empty repository on GitHub with no README or license, then from the repository folder:
+Crie um repositório vazio no GitHub, sem README ou licença, e execute estes comandos na pasta do repositório:
 
 ```sh
 git init -b main
-git config user.name "<your name>"
-git config user.email "<your email or GitHub noreply address>"
+git config user.name "<seu nome>"
+git config user.email "<seu e-mail ou endereço noreply do GitHub>"
 git add .
-git commit -m "initial commit"
-git remote add origin https://github.com/<username>/woundinjury.git
+git commit -m "commit inicial"
+git remote add origin https://github.com/SEU_USUARIO/woundinjury.git
 git push -u origin main
 ```
 
-GitHub will ask you to authenticate. Use a personal access token or the GitHub CLI (`pkg install gh`, then `gh auth login`).
+O GitHub solicitará autenticação. Use um token de acesso pessoal ou a CLI do GitHub (`pkg install gh` e, em seguida, `gh auth login`).
 
-If the repository is named exactly like your GitHub username, its README is shown on your profile page.
+Se o repositório tiver exatamente o mesmo nome do seu usuário no GitHub, o README será exibido na página do seu perfil.
 
-After the first push:
+Depois do primeiro push:
 
-1. Replace the contact placeholders in `README.md`.
-2. Enable private vulnerability reporting under **Settings**, **Advanced Security**, so the link in `SECURITY.md` works.
-3. Check the **Actions** tab to confirm that `validate` passes.
+1. Confira as informações de contato no `README.md`.
+2. Ative o envio privado de vulnerabilidades em **Settings** > **Advanced Security** para habilitar as instruções de `SECURITY.md`.
+3. Confira a aba **Actions** para confirmar que a validação passou.

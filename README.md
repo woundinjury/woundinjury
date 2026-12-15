@@ -4,8 +4,6 @@
 
 Um espaço pessoal para experimentos, código, desenvolvimento e aprendizado contínuo.
 
-<!-- Preencha os campos de contato antes de publicar. -->
-
 ## sobre
 
 Sou **w.** e desenvolvo sob o nome woundinjury. Estou aprendendo desenvolvimento de software no Android com Termux, Bash e Node.js. O que crio fica por aqui: primeiro, pequenos experimentos; depois, projetos completos quando estiverem prontos.
@@ -56,7 +54,6 @@ A versão completa está em [docs/roadmap.md](docs/roadmap.md).
 
 - **e-mail:** `woundinjury@gmail.com`
 - **GitHub:** `https://github.com/woundinjury`
-- **outro:** ``
 
 <p align="center">
   <sub>woundinjury / feito por w. / <a href="LICENSE">MIT</a></sub>

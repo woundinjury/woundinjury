@@ -10,22 +10,22 @@
   <line x1="0" y1="66" x2="720" y2="66" stroke="#1f1f1f"/>
   <rect x="48" y="86" width="3" height="22" fill="#b8262b"/>
   <text class="m" x="64" y="104" font-size="18" fill="#e8e8e8">$ node hello-world.js</text>
-  <text class="m" x="48" y="148" font-size="18" fill="#e8e8e8">hello, world.</text>
-  <text class="m" x="48" y="176" font-size="18" fill="#8a8a8a">woundinjury — made by <tspan fill="#b8262b">w.</tspan></text>
-  <text class="m" x="69.6" y="216" font-size="18" fill="#8a8a8a">node</text>
-  <text class="m" x="177.6" y="216" font-size="18" fill="#e8e8e8">v22.12.0</text>
-  <text class="m" x="69.6" y="244" font-size="18" fill="#8a8a8a">platform</text>
-  <text class="m" x="177.6" y="244" font-size="18" fill="#e8e8e8">android (arm64)</text>
-  <text class="m" x="69.6" y="272" font-size="18" fill="#8a8a8a">termux</text>
-  <text class="m" x="177.6" y="272" font-size="18" fill="#e8e8e8">yes</text>
+  <text class="m" x="48" y="148" font-size="18" fill="#e8e8e8">olá, mundo.</text>
+  <text class="m" x="48" y="176" font-size="18" fill="#8a8a8a">woundinjury — feito por <tspan fill="#b8262b">w.</tspan></text>
+  <text class="m" x="69.6" y="216" font-size="18" fill="#8a8a8a">Node.js</text>
+  <text class="m" x="220" y="216" font-size="18" fill="#e8e8e8">v22.12.0</text>
+  <text class="m" x="69.6" y="244" font-size="18" fill="#8a8a8a">plataforma</text>
+  <text class="m" x="220" y="244" font-size="18" fill="#e8e8e8">android (arm64)</text>
+  <text class="m" x="69.6" y="272" font-size="18" fill="#8a8a8a">Termux</text>
+  <text class="m" x="220" y="272" font-size="18" fill="#e8e8e8">sim</text>
   <text class="m" x="69.6" y="300" font-size="18" fill="#8a8a8a">shell</text>
-  <text class="m" x="177.6" y="300" font-size="18" fill="#e8e8e8">bash</text>
-  <text class="m" x="69.6" y="328" font-size="18" fill="#8a8a8a">cpus</text>
-  <text class="m" x="177.6" y="328" font-size="18" fill="#e8e8e8">8</text>
-  <text class="m" x="69.6" y="356" font-size="18" fill="#8a8a8a">memory</text>
-  <text class="m" x="177.6" y="356" font-size="18" fill="#e8e8e8">7.2 GiB</text>
-  <text class="m" x="69.6" y="384" font-size="18" fill="#8a8a8a">uptime</text>
-  <text class="m" x="177.6" y="384" font-size="18" fill="#e8e8e8">3h 12m</text>
+  <text class="m" x="220" y="300" font-size="18" fill="#e8e8e8">bash</text>
+  <text class="m" x="69.6" y="328" font-size="18" fill="#8a8a8a">CPUs</text>
+  <text class="m" x="220" y="328" font-size="18" fill="#e8e8e8">8</text>
+  <text class="m" x="69.6" y="356" font-size="18" fill="#8a8a8a">memória</text>
+  <text class="m" x="220" y="356" font-size="18" fill="#e8e8e8">7.2 GiB</text>
+  <text class="m" x="69.6" y="384" font-size="18" fill="#8a8a8a">tempo ativo</text>
+  <text class="m" x="220" y="384" font-size="18" fill="#e8e8e8">3h 12min</text>
   <line x1="0" y1="412" x2="720" y2="412" stroke="#1f1f1f"/>
   <text class="m" x="48" y="440" font-size="14" fill="#8a8a8a">saída de exemplo</text>
 </svg>

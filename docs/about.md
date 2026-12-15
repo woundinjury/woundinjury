@@ -1,35 +1,35 @@
-# About
+# Sobre
 
 <p align="center">
-  <img src="../assets/logo.svg" alt="woundinjury, made by w." width="440">
+  <img src="../assets/logo.svg" alt="woundinjury, feito por w." width="440">
 </p>
 
-woundinjury is the name I build under, signed *made by w.* It is a personal workspace for experiments, code, development and continuous learning, kept in the open as a repository.
+woundinjury é o nome sob o qual desenvolvo, assinado *feito por w.* É um espaço pessoal para experimentos, código, desenvolvimento e aprendizado contínuo, mantido publicamente neste repositório.
 
-## What it is and what it is not
+## O que é e o que não é
 
-It is a record of learning: small programs, notes and tools, written on Android in Termux, mostly in JavaScript and Bash. It is not a professional portfolio, and it makes no claims about experience, expertise or credentials.
+É um registro de aprendizado: pequenos programas, anotações e ferramentas, feitos no Android com Termux, principalmente em JavaScript e Bash. Não é um portfólio profissional nem faz alegações sobre experiência, especialização ou credenciais.
 
-## Profile
+## Perfil
 
-- **Language:** JavaScript
-- **Runtime:** Node.js
+- **Linguagem:** JavaScript
+- **Ambiente de execução:** Node.js
 - **Shell:** Bash
-- **Environment:** Android / Termux
-- **Interests:** Linux, command-line tools, automation, software development
+- **Plataforma:** Android / Termux
+- **Interesses:** Linux, ferramentas de linha de comando, automação e desenvolvimento de software
 
-## Principles
+## Princípios
 
-- Build small things, and finish them.
-- Prefer the standard library to a dependency.
-- Write the documentation for the code that exists, not the code I hope to write.
-- Keep the repository quiet: no badges for show, no animation, no filler.
+- Criar coisas pequenas e concluí-las.
+- Preferir a biblioteca padrão a uma dependência.
+- Documentar o código que existe, não o código que espero escrever.
+- Manter o repositório discreto: sem badges decorativos, animações ou conteúdo de preenchimento.
 
-## Visual language
+## Identidade visual
 
-Dark, minimal and understated. One accent colour, used sparingly.
+Escura, minimalista e discreta. Uma cor de destaque, usada com moderação.
 
-| Role | Hex |
+| Elemento | Hexadecimal |
 | ---- | --- |
 | Background | `#0a0a0a` |
 | Border | `#1f1f1f` |
@@ -37,4 +37,4 @@ Dark, minimal and understated. One accent colour, used sparingly.
 | Secondary text | `#8a8a8a` |
 | Accent, deep red | `#b8262b` |
 
-Type is a system monospace stack for the wordmark and code, paired with a clean system sans-serif for descriptive text. The logo mark is a lowercase *w* whose last stroke is red. The assets are in [`assets/`](../assets).
+A tipografia usa fontes monoespaçadas do sistema para a marca e o código, combinadas com uma fonte sem serifa para os textos descritivos. O símbolo é um *w* minúsculo cujo último traço é vermelho. Os arquivos estão em [`assets/`](../assets).

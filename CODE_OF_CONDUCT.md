@@ -1,25 +1,25 @@
-# Code of Conduct
+# Código de Conduta
 
-This is a small personal repository. The rule is simple: be respectful, and keep the space useful for learning.
+Este é um pequeno repositório pessoal. A regra é simples: respeite as pessoas e ajude a manter este espaço útil para o aprendizado.
 
-## Expected behavior
+## Comportamentos esperados
 
-- Be kind and patient, especially with people who are still learning.
-- Give feedback on the work, not the person.
-- Accept that people have different experience levels and different ways of working.
-- Assume good faith, and say so when something is unclear instead of guessing.
+- Seja gentil e paciente, especialmente com quem ainda está aprendendo.
+- Comente o trabalho, não a pessoa.
+- Respeite que as pessoas têm diferentes níveis de experiência e formas de trabalhar.
+- Presuma boa-fé e peça esclarecimentos quando algo não estiver claro, em vez de fazer suposições.
 
-## Unacceptable behavior
+## Comportamentos inaceitáveis
 
-- Harassment, insults, threats or discriminatory language.
-- Publishing someone else's private information.
-- Spam, or content unrelated to the repository.
-- Anything else that a reasonable person would call hostile in a professional setting.
+- Assédio, insultos, ameaças ou linguagem discriminatória.
+- Publicação de informações privadas de outras pessoas.
+- Spam ou conteúdo sem relação com o repositório.
+- Qualquer outra conduta que uma pessoa razoável consideraria hostil em um ambiente profissional.
 
-## Scope
+## Abrangência
 
-This applies to issues, pull requests, discussions and any other space connected to this repository.
+Estas regras se aplicam a issues, pull requests, discussões e qualquer outro espaço relacionado a este repositório.
 
-## Enforcement
+## Aplicação
 
-The maintainer may edit or remove comments, close issues and pull requests, and block people who break these rules. To report a problem, use the contact method listed in the [README](README.md). If you need to report someone privately and no contact is listed yet, open a minimal issue asking for a private channel, without including details.
+A pessoa responsável pela manutenção pode editar ou remover comentários, fechar issues e pull requests e bloquear quem descumprir estas regras. Para relatar um problema, use o contato indicado no [README](README.md). Se precisar fazer um relato privado e ainda não houver contato disponível, abra uma issue breve pedindo um canal privado, sem incluir detalhes.

@@ -1,31 +1,31 @@
 ---
-name: Bug report
-about: Something in this repository does not work as documented
+name: Relato de bug
+about: Algo neste repositório não funciona como documentado
 title: ''
 labels: bug
 assignees: ''
 ---
 
-**What happened**
+**O que aconteceu**
 
-A clear description of the problem.
+Descreva o problema com clareza.
 
-**What you expected**
+**O que você esperava**
 
-What should have happened instead.
+O que deveria ter acontecido?
 
-**How to reproduce**
+**Como reproduzir**
 
-1. First step
-2. Second step
-3. What went wrong
+1. Primeiro passo
+2. Segundo passo
+3. O que deu errado
 
-**Environment**
+**Ambiente**
 
-- Node.js version (`node --version`):
-- Platform (for example Android / Termux, Linux, macOS):
+- Versão do Node.js (`node --version`):
+- Plataforma (por exemplo, Android / Termux, Linux ou macOS):
 - Shell:
 
-**Output**
+**Saída**
 
-Paste any error output here. Remove tokens, paths or anything private first.
+Cole aqui a saída de erro. Antes, remova tokens, caminhos ou qualquer informação privada.
