@@ -1,63 +1,63 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="woundinjury, made by w. Quietly building things." width="100%">
+  <img src="assets/banner.svg" alt="woundinjury, feito por w. Construindo em silêncio." width="100%">
 </p>
 
-A personal space for experiments, code, development and continuous learning.
+Um espaço pessoal para experimentos, código, desenvolvimento e aprendizado contínuo.
 
-<!-- Replace the placeholders in the contact section before publishing. -->
+<!-- Preencha os campos de contato antes de publicar. -->
 
-## about
+## sobre
 
-I'm **w.**, and I build under the name woundinjury. I'm learning software development on Android with Termux, Bash and Node.js. What I make lives here: small experiments first, proper projects when they earn it.
+Sou **w.** e desenvolvo sob o nome woundinjury. Estou aprendendo desenvolvimento de software no Android com Termux, Bash e Node.js. O que crio fica por aqui: primeiro, pequenos experimentos; depois, projetos completos quando estiverem prontos.
 
-This is a learning space. It makes no claims about professional experience.
+Este é um espaço de aprendizado, sem alegações de experiência profissional.
 
-## stack
+## tecnologias
 
-- **language:** JavaScript
-- **runtime:** Node.js
+- **linguagem:** JavaScript
+- **ambiente de execução:** Node.js
 - **shell:** Bash
-- **environment:** Android / Termux
+- **plataforma:** Android / Termux
 
-## workspace
+## espaço de trabalho
 
-Everything runs from the command line in Termux. The first experiment prints a report about the environment it runs in:
+Tudo é executado pela linha de comando no Termux. O primeiro experimento exibe um relatório sobre o ambiente em que está sendo executado:
 
 ```sh
 node experiments/javascript/hello-world.js
 ```
 
-<img src="assets/preview.svg" alt="Terminal card showing sample output of hello-world.js: node version, platform, Termux, shell, CPU count, memory and uptime." width="720">
+<img src="assets/preview.svg" alt="Janela de terminal com uma amostra da saída de hello-world.js: versão do Node.js, plataforma, Termux, shell, quantidade de CPUs, memória e tempo ativo." width="720">
 
-Setup notes are in [docs/development.md](docs/development.md).
+As instruções de configuração estão em [docs/development.md](docs/development.md).
 
-## interests
+## interesses
 
 - Linux
-- command-line tools
-- automation
-- software development
+- ferramentas de linha de comando
+- automação
+- desenvolvimento de software
 
-## selected projects
+## projetos em destaque
 
-- [`hello-world.js`](experiments/javascript/hello-world.js): an environment report for Node.js on Termux. No dependencies, with tests.
-- [`check-repo.js`](scripts/check-repo.js): the checks CI runs on this repository. Syntax, required files, links, SVGs and accidental secrets.
-- [`projects/`](projects/README.md): where experiments go once they grow into something worth keeping. Empty for now.
+- [`hello-world.js`](experiments/javascript/hello-world.js): um relatório do ambiente para Node.js no Termux. Sem dependências e com testes.
+- [`check-repo.js`](scripts/check-repo.js): verificações que a integração contínua executa neste repositório: sintaxe, arquivos obrigatórios, links, SVGs e possíveis segredos acidentais.
+- [`projects/`](projects/README.md): onde ficam os experimentos que se tornam projetos que vale a pena manter. Ainda está vazio.
 
-## learning
+## aprendizado
 
-- **now:** Node.js core modules (`fs`, `path`, `child_process`), Bash scripting, Git workflow
-- **next:** small command-line tools, Linux fundamentals
-- **later:** automation
+- **agora:** módulos principais do Node.js (`fs`, `path`, `child_process`), scripts Bash e fluxo de trabalho com Git
+- **a seguir:** pequenas ferramentas de linha de comando e fundamentos de Linux
+- **mais adiante:** automação
 
-The longer version is in [docs/roadmap.md](docs/roadmap.md).
+A versão completa está em [docs/roadmap.md](docs/roadmap.md).
 
-## contact
+## contato
 
-- **email:** `woundinjury@gmail.com`
-- **github:** `https://github.com/woundinjury`
-- **other:** ``
+- **e-mail:** `woundinjury@gmail.com`
+- **GitHub:** `https://github.com/woundinjury`
+- **outro:** ``
 
 <p align="center">
-  <sub>woundinjury / made by w. / <a href="LICENSE">MIT</a></sub>
+  <sub>woundinjury / feito por w. / <a href="LICENSE">MIT</a></sub>
 </p>

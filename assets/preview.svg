@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" width="720" height="456" role="img" aria-labelledby="t d">
-  <title id="t">node hello-world.js, sample output</title>
-  <desc id="d">A dark terminal card showing the environment report printed by experiments/javascript/hello-world.js on Android with Termux.</desc>
+  <title id="t">node hello-world.js, exemplo de saída</title>
+  <desc id="d">Uma janela de terminal escura com o relatório de ambiente exibido por experiments/javascript/hello-world.js no Android com Termux.</desc>
   <style>
     .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
   </style>
@@ -27,5 +27,5 @@
   <text class="m" x="69.6" y="384" font-size="18" fill="#8a8a8a">uptime</text>
   <text class="m" x="177.6" y="384" font-size="18" fill="#e8e8e8">3h 12m</text>
   <line x1="0" y1="412" x2="720" y2="412" stroke="#1f1f1f"/>
-  <text class="m" x="48" y="440" font-size="14" fill="#8a8a8a">sample output</text>
+  <text class="m" x="48" y="440" font-size="14" fill="#8a8a8a">saída de exemplo</text>
 </svg>
