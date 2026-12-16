@@ -1,41 +1,38 @@
-# Contributing
+# Contribuição
 
-woundinjury is a personal repository for experiments and learning. Contributions are welcome, but small and focused ones work best: typo fixes, bug reports, corrections to documentation, and suggestions for the examples.
+Este é um repositório pessoal para experimentos e aprendizado. Contribuições pequenas e focadas são bem-vindas.
 
-For anything larger than a small fix, open an issue first so we can agree on the direction before you spend time on it. Replies may take a while.
+Para uma mudança maior que uma correção simples, abra uma issue antes.
 
-## Ground rules
+## Regras
 
-- Keep it simple. This repository has no dependencies on purpose, and changes should not add any without a strong reason.
-- Documentation must match the code. If you change behavior, update the docs in the same pull request.
-- Never commit secrets, tokens, keys or personal data.
-- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
-- Report security problems privately, as described in [SECURITY.md](SECURITY.md).
+- Mantenha as mudanças simples e sem novas dependências.
+- Atualize a documentação quando alterar o comportamento.
+- Nunca envie segredos, tokens, chaves ou dados pessoais.
+- Respeite o [Código de Conduta](CODE_OF_CONDUCT.md).
+- Reporte problemas de segurança conforme a [Política de Segurança](SECURITY.md).
 
-## Setup
+## Configuração
 
-You need Node.js 18 or newer. Setup for Termux and other systems is in [docs/development.md](docs/development.md).
+Você precisa do Node.js 18 ou superior. A configuração está em [docs/development.md](docs/development.md).
 
 ```sh
-git clone <your-fork-url>
-cd woundinjury
 npm test
 npm run check
 ```
 
-Both commands must pass before you open a pull request. They are the same checks CI runs.
+Ambos devem passar antes de abrir um pull request.
 
 ## Pull requests
 
-1. Fork the repository and create a branch from `main`.
-2. Make one focused change.
-3. Add or update tests when you change JavaScript behavior.
-4. Add a line to [CHANGELOG.md](CHANGELOG.md) under `Unreleased`.
-5. Describe what changed and why.
+1. Crie uma branch a partir de `main`.
+2. Faça uma mudança focada.
+3. Atualize os testes quando o JavaScript mudar.
+4. Atualize o [CHANGELOG.md](CHANGELOG.md) na seção `Não lançado`.
+5. Explique o que mudou e por quê.
 
-## Style
+## Estilo
 
-- Formatting follows `.editorconfig`: UTF-8, LF line endings, two-space indent, final newline.
-- JavaScript runs in strict mode and uses the Node.js standard library only.
-- Commit messages are short and lowercase, in the imperative: `fix uptime formatting`.
-- Public documentation is written in plain, concise English.
+- UTF-8, finais de linha LF, indentação de dois espaços e nova linha final.
+- JavaScript em modo estrito, usando apenas a biblioteca padrão.
+- Documentação pública clara e concisa em português-BR.

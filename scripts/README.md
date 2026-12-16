@@ -1,22 +1,20 @@
-# scripts
+# Scripts
 
-Maintenance tooling for this repository. Plain Node.js, no dependencies.
+Ferramentas de manutenção escritas em Node.js, sem dependências.
 
 ## check-repo.js
 
-Runs the integrity checks that CI runs, so problems can be found locally first.
+Executa localmente as mesmas verificações usadas pela integração contínua.
 
 ```sh
-node scripts/check-repo.js                run every check
-node scripts/check-repo.js syntax links   run only the named checks
+node scripts/check-repo.js
+node scripts/check-repo.js syntax links
 ```
 
-| Check | What it verifies |
-| ----- | ---------------- |
-| `syntax` | Every `.js`, `.cjs` and `.mjs` file passes `node --check`. |
-| `structure` | Required files exist, no `.env` or log files are committed, and `package.json` is valid JSON with no dependencies. |
-| `links` | Relative links and image references in Markdown files point to files that exist. |
-| `svg` | SVG files are well-formed, small, declare a namespace, `viewBox` and `<title>`, and contain no scripts or external resources. |
-| `secrets` | No file matches common token, key or hard-coded credential patterns. |
-
-The exit code is `0` when everything passes, `1` when a check fails and `2` for invalid usage. `npm run check` runs the same script.
+| Verificação | O que verifica |
+| --- | --- |
+| `syntax` | Arquivos JavaScript passam por `node --check`. |
+| `structure` | Arquivos obrigatórios existem e `package.json` é válido. |
+| `links` | Links relativos existem. |
+| `svg` | SVGs são válidos, pequenos e acessíveis. |
+| `secrets` | Não há padrões comuns de tokens ou credenciais. |

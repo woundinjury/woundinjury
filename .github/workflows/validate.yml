@@ -36,21 +36,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Check out repository
+      - name: Obter repositório
         uses: actions/checkout@v6
         with:
           persist-credentials: false
 
-      - name: Set up Node.js
+      - name: Configurar Node.js
         uses: actions/setup-node@v6
         with:
           node-version: lts/*
 
-      - name: Validate JavaScript syntax
+      - name: Validar sintaxe JavaScript
         run: node scripts/check-repo.js syntax
 
-      - name: Check repository integrity
+      - name: Verificar integridade do repositório
         run: node scripts/check-repo.js structure links svg secrets
 
-      - name: Run tests
+      - name: Executar testes
         run: npm test

@@ -1,19 +1,19 @@
 ---
-name: Feature request
-about: Suggest an improvement or a new experiment
+name: Sugerir uma melhoria
+about: Sugira uma melhoria ou um novo experimento
 title: ''
 labels: enhancement
 assignees: ''
 ---
 
-**What would you like to see**
+**O que você quer ver**
 
-A short description of the idea.
+Descreva a ideia.
 
-**Why it would be useful**
+**Por que ela seria útil**
 
-The problem it solves, or what it would make easier.
+Explique o problema que ela resolve.
 
-**Alternatives considered**
+**Alternativas consideradas**
 
-Anything else you tried or thought about.
+Liste outras soluções já consideradas.

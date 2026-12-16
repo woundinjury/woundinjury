@@ -3,18 +3,18 @@
 
 /**
  * hello-world.js
- * woundinjury, made by w.
+ * woundinjury, feito por w.
  *
- * Prints a short report about the environment it runs in. Written for
- * Node.js on Android / Termux, but it works anywhere Node.js 18+ runs.
- * No dependencies.
+ * Mostra um breve relatório do ambiente em que o programa executa.
+ * Foi escrito para Node.js no Android / Termux, mas funciona em qualquer
+ * ambiente com Node.js 18 ou superior. Não usa dependências.
  *
- * Usage:
- *   node hello-world.js           human-readable report
- *   node hello-world.js --json    the same data as JSON
- *   node hello-world.js --help    show usage
+ * Uso:
+ *   node hello-world.js           relatório legível
+ *   node hello-world.js --json    dados em JSON
+ *   node hello-world.js --help    mostrar ajuda
  *
- * Exit codes: 0 success, 1 unexpected error, 2 invalid usage.
+ * Códigos: 0 sucesso, 1 erro inesperado, 2 uso inválido.
  */
 
 const os = require('node:os');
@@ -22,23 +22,22 @@ const path = require('node:path');
 
 const IDENTITY = Object.freeze({
   name: 'woundinjury',
-  signature: 'made by w.',
+  signature: 'feito por w.',
 });
 
 const HELP = [
-  'usage: node hello-world.js [options]',
+  'uso: node hello-world.js [opções]',
   '',
-  'options:',
-  '  --json      print the report as JSON',
-  '  -h, --help  show this message',
+  'opções:',
+  '  --json      imprime o relatório em JSON',
+  '  -h, --help  mostra esta ajuda',
 ].join('\n');
 
 class UsageError extends Error {}
 
 /**
- * Run a reader and return a fallback if it throws or returns nothing.
- * Some os calls fail on Android (for example os.userInfo), so every
- * lookup that touches the system goes through here.
+ * Executa uma leitura e retorna um valor padrão se ela falhar ou não retornar nada.
+ * Algumas chamadas do sistema falham no Android, portanto todas passam por aqui.
  */
 function safe(read, fallback = null) {
   try {
@@ -58,7 +57,7 @@ function shellName(env = process.env) {
 }
 
 function formatBytes(bytes) {
-  if (!Number.isFinite(bytes) || bytes < 0) return 'unknown';
+  if (!Number.isFinite(bytes) || bytes < 0) return 'desconhecido';
   const units = ['B', 'KiB', 'MiB', 'GiB', 'TiB'];
   let value = bytes;
   let unit = 0;
@@ -70,7 +69,7 @@ function formatBytes(bytes) {
 }
 
 function formatDuration(totalSeconds) {
-  if (!Number.isFinite(totalSeconds) || totalSeconds < 0) return 'unknown';
+  if (!Number.isFinite(totalSeconds) || totalSeconds < 0) return 'desconhecido';
   const seconds = Math.floor(totalSeconds);
   const days = Math.floor(seconds / 86400);
   const hours = Math.floor((seconds % 86400) / 3600);
@@ -107,12 +106,12 @@ function collectInfo({ osModule = os, env = process.env, proc = process } = {}) 
 function toRows(info) {
   return [
     ['node', info.node],
-    ['platform', `${info.platform} (${info.arch})`],
-    ['termux', info.termux ? 'yes' : 'no'],
-    ['shell', info.shell ?? 'unknown'],
-    ['cpus', info.cpus === null ? 'unknown' : String(info.cpus)],
-    ['memory', formatBytes(info.memoryBytes)],
-    ['uptime', formatDuration(info.uptimeSeconds)],
+    ['plataforma', `${info.platform} (${info.arch})`],
+    ['termux', info.termux ? 'sim' : 'não'],
+    ['shell', info.shell ?? 'desconhecido'],
+    ['cpus', info.cpus === null ? 'desconhecido' : String(info.cpus)],
+    ['memória', formatBytes(info.memoryBytes)],
+    ['atividade', formatDuration(info.uptimeSeconds)],
   ];
 }
 
@@ -120,7 +119,7 @@ function render(info) {
   const rows = toRows(info);
   const labelWidth = Math.max(...rows.map(([label]) => label.length)) + 2;
   return [
-    'hello, world.',
+    'olá, mundo.',
     `${IDENTITY.name} \u2014 ${IDENTITY.signature}`,
     '',
     ...rows.map(([label, value]) => `  ${label.padEnd(labelWidth)}${value}`),
@@ -132,7 +131,7 @@ function parseArgs(argv) {
   for (const arg of argv) {
     if (arg === '--json') options.json = true;
     else if (arg === '--help' || arg === '-h') options.help = true;
-    else throw new UsageError(`unknown option: ${arg}`);
+    else throw new UsageError(`opção desconhecida: ${arg}`);
   }
   return options;
 }
@@ -145,7 +144,7 @@ function main(argv = process.argv.slice(2), io = {}) {
     options = parseArgs(argv);
   } catch (error) {
     if (error instanceof UsageError) {
-      stderr.write(`error: ${error.message}\n\n${HELP}\n`);
+      stderr.write(`erro: ${error.message}\n\n${HELP}\n`);
       return 2;
     }
     throw error;
@@ -165,7 +164,7 @@ if (require.main === module) {
   try {
     process.exitCode = main();
   } catch (error) {
-    console.error(`unexpected error: ${error.message}`);
+    console.error(`erro inesperado: ${error.message}`);
     process.exitCode = 1;
   }
 }

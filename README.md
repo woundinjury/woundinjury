@@ -1,63 +1,45 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="woundinjury, made by w. Quietly building things." width="100%">
+  <img src="assets/banner.svg" alt="woundinjury, feito por w. Construindo coisas com calma." width="100%">
 </p>
 
-A personal space for experiments, code, development and continuous learning.
+Espaço pessoal para experimentos, código, desenvolvimento e aprendizado contínuo.
 
-<!-- Replace the placeholders in the contact section before publishing. -->
+## Sobre
 
-## about
+Sou **w.** e desenvolvo sob o nome **woundinjury**. Aprendo desenvolvimento de software no Android, com Termux, Bash e Node.js.
 
-I'm **w.**, and I build under the name woundinjury. I'm learning software development on Android with Termux, Bash and Node.js. What I make lives here: small experiments first, proper projects when they earn it.
+Este repositório começa com experimentos pequenos e registra o que aprendo ao longo do caminho. Não apresenta experiência profissional.
 
-This is a learning space. It makes no claims about professional experience.
+## Tecnologias
 
-## stack
-
-- **language:** JavaScript
-- **runtime:** Node.js
+- **linguagem:** JavaScript
+- **executável:** Node.js
 - **shell:** Bash
-- **environment:** Android / Termux
+- **ambiente:** Android / Termux
 
-## workspace
+## Primeiro experimento
 
-Everything runs from the command line in Termux. The first experiment prints a report about the environment it runs in:
+O primeiro experimento mostra informações do ambiente:
 
 ```sh
 node experiments/javascript/hello-world.js
 ```
 
-<img src="assets/preview.svg" alt="Terminal card showing sample output of hello-world.js: node version, platform, Termux, shell, CPU count, memory and uptime." width="720">
+<img src="assets/preview.svg" alt="Terminal com o resultado de hello-world.js: versão do Node, plataforma, Termux, shell, CPUs, memória e tempo ativo." width="720">
 
-Setup notes are in [docs/development.md](docs/development.md).
+O ambiente de desenvolvimento está em [docs/development.md](docs/development.md). Os próximos objetivos estão em [docs/roadmap.md](docs/roadmap.md).
 
-## interests
+## Projetos
 
-- Linux
-- command-line tools
-- automation
-- software development
+- [`hello-world.js`](experiments/javascript/hello-world.js): relatório do ambiente no Node.js e Termux.
+- [`check-repo.js`](scripts/check-repo.js): verificações locais usadas pela integração contínua.
+- [`projects/`](projects/README.md): projetos completos. Atualmente vazio.
 
-## selected projects
-
-- [`hello-world.js`](experiments/javascript/hello-world.js): an environment report for Node.js on Termux. No dependencies, with tests.
-- [`check-repo.js`](scripts/check-repo.js): the checks CI runs on this repository. Syntax, required files, links, SVGs and accidental secrets.
-- [`projects/`](projects/README.md): where experiments go once they grow into something worth keeping. Empty for now.
-
-## learning
-
-- **now:** Node.js core modules (`fs`, `path`, `child_process`), Bash scripting, Git workflow
-- **next:** small command-line tools, Linux fundamentals
-- **later:** automation
-
-The longer version is in [docs/roadmap.md](docs/roadmap.md).
-
-## contact
+## Contato
 
 - **email:** `woundinjury@gmail.com`
 - **github:** `https://github.com/woundinjury`
-- **other:** ``
 
 <p align="center">
-  <sub>woundinjury / made by w. / <a href="LICENSE">MIT</a></sub>
+  <sub>woundinjury / feito por w. / <a href="LICENSE">MIT</a></sub>
 </p>
