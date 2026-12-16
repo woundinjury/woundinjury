@@ -42,7 +42,7 @@ Estes são objetivos de aprendizado, não compromissos.
 
 - [ ] Mais experimentos documentados<br>
   *More documented experiments*
-- [ ] Um experimento em Bash<br>
+- [x] Um experimento em Bash<br>
   *A Bash experiment*
 - [ ] O primeiro projeto completo<br>
   *The first complete project*

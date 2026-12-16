@@ -10,7 +10,7 @@
   },
   "scripts": {
     "hello": "node experiments/javascript/hello-world.js",
-    "test": "node --test experiments/javascript/hello-world.test.js",
+    "test": "node --test experiments/javascript/hello-world.test.js experiments/bash/backup.test.js",
     "check": "node scripts/check-repo.js"
   }
 }

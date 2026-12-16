@@ -4,6 +4,7 @@
 
 - Node.js 18+
 - Git
+- Bash, tar
 
 O repositório não usa dependências.
 
@@ -76,6 +77,16 @@ O programa exibe o relatório em português.
 Os códigos de saída são `0` para sucesso, `1` para erro inesperado e `2` para uso inválido.
 
 *Exit codes are `0` for success, `1` for an unexpected error, and `2` for invalid usage.*
+
+### backup.sh
+
+```sh
+bash experiments/bash/backup.sh PASTA [DESTINO]
+```
+
+Cria um `.tar.gz` da pasta no destino, ou no diretório atual. O destino não pode ficar dentro da pasta.
+
+*Creates a `.tar.gz` of the folder in the destination, or in the current directory. The destination cannot be inside the folder.*
 
 ## Testes e verificações / Tests and checks
 

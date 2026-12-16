@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '**/*.js'
+      - '**/*.sh'
       - '**/*.md'
       - '**/*.svg'
       - 'package.json'
@@ -15,6 +16,7 @@ on:
   pull_request:
     paths:
       - '**/*.js'
+      - '**/*.sh'
       - '**/*.md'
       - '**/*.svg'
       - 'package.json'

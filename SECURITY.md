@@ -16,7 +16,7 @@ Informe o que encontrou, onde ocorre e como reproduzir. Não inclua segredos rea
 
 ## Escopo
 
-O repositório contém documentação, imagens SVG e pequenos scripts Node.js. Não oferece serviços, não guarda dados de usuários e não usa dependências.
+O repositório contém documentação, imagens SVG e pequenos scripts em Node.js e Bash. Não oferece serviços, não guarda dados de usuários e não usa dependências.
 
 ---
 
@@ -36,4 +36,4 @@ Describe what you found, where it happens, and how to reproduce it. Do not inclu
 
 ## Scope
 
-This repository contains documentation, SVG images, and small Node.js scripts. It offers no services, stores no user data, and has no dependencies.
+This repository contains documentation, SVG images, and small Node.js and Bash scripts. It offers no services, stores no user data, and has no dependencies.

@@ -16,6 +16,7 @@ npm-debug.log*
 coverage/
 .cache/
 *.tmp
+*.tar.gz
 
 # operating system
 .DS_Store

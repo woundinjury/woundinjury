@@ -21,3 +21,5 @@ Programas pequenos e independentes escritos para aprender algo. Não são produt
 | --- | --- |
 | [`javascript/hello-world.js`](javascript/hello-world.js) | Mostra Node.js, plataforma, Termux, shell, CPUs, memória e tempo ativo.<br>*Shows Node.js, platform, Termux, shell, CPUs, memory, and uptime.* |
 | [`javascript/hello-world.test.js`](javascript/hello-world.test.js) | Testes do experimento.<br>*Tests for the experiment.* |
+| [`bash/backup.sh`](bash/backup.sh) | Compacta uma pasta em um `.tar.gz` com data e hora no nome.<br>*Compresses a folder into a timestamped `.tar.gz`.* |
+| [`bash/backup.test.js`](bash/backup.test.js) | Testes do experimento em Bash.<br>*Tests for the Bash experiment.* |

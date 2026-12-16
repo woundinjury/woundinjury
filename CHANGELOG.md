@@ -6,6 +6,10 @@ Este projeto usa o formato de [Keep a Changelog](https://keepachangelog.com/pt-B
 
 ## [Não lançado / Unreleased]
 
+### Adicionado
+
+- Experimento em Bash: `backup.sh`, com testes.
+
 ### Alterado
 
 - Identidade visual: nova paleta, marca quadrada, banner e prévia redesenhados.
@@ -17,6 +21,10 @@ Este projeto usa o formato de [Keep a Changelog](https://keepachangelog.com/pt-B
 
 - Instruções de instalação a partir do ZIP baixado do GitHub.
 - Alinhamento da prévia, agora igual à saída de `hello-world.js`.
+
+### Added
+
+- Bash experiment: `backup.sh`, with tests.
 
 ### Changed
 

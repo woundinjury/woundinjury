@@ -28,9 +28,13 @@ JavaScript / Node.js / Bash / Android / Termux / Git
 - [`hello-world.js`](experiments/javascript/hello-world.js)<br>
   Mostra um relatório do ambiente no Node.js e no Termux.<br>
   *Prints an environment report on Node.js and Termux.*
+- [`backup.sh`](experiments/bash/backup.sh)<br>
+  Compacta uma pasta em um arquivo `.tar.gz` com data no nome.<br>
+  *Compresses a folder into a dated `.tar.gz` archive.*
 
 ```sh
 node experiments/javascript/hello-world.js
+bash experiments/bash/backup.sh PASTA DESTINO
 ```
 
 <p align="center">
