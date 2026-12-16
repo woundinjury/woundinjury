@@ -1,31 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 456" width="720" height="456" role="img" aria-labelledby="t d">
-  <title id="t">Saída de exemplo de node hello-world.js</title>
-  <desc id="d">Terminal escuro mostrando o relatório do ambiente produzido por experiments/javascript/hello-world.js no Android com Termux.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" width="720" height="452" role="img" aria-labelledby="t d">
+  <title id="t">Saída de exemplo de hello-world.js / Sample output of hello-world.js</title>
+  <desc id="d">Terminal escuro com o relatório do ambiente no Android com Termux. Dark terminal showing the environment report on Android with Termux.</desc>
   <style>
     .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
   </style>
-  <rect width="720" height="456" fill="#0a0a0a"/>
-  <rect x="0.5" y="0.5" width="719" height="455" fill="none" stroke="#1f1f1f"/>
-  <text class="m" x="48" y="46" font-size="16" fill="#8a8a8a">~/woundinjury/experiments/javascript</text>
-  <line x1="0" y1="66" x2="720" y2="66" stroke="#1f1f1f"/>
-  <rect x="48" y="86" width="3" height="22" fill="#b8262b"/>
-  <text class="m" x="64" y="104" font-size="18" fill="#e8e8e8">$ node hello-world.js</text>
-  <text class="m" x="48" y="148" font-size="18" fill="#e8e8e8">olá, mundo.</text>
-  <text class="m" x="48" y="176" font-size="18" fill="#8a8a8a">woundinjury — feito por <tspan fill="#b8262b">w.</tspan></text>
-  <text class="m" x="69.6" y="216" font-size="18" fill="#8a8a8a">node</text>
-  <text class="m" x="177.6" y="216" font-size="18" fill="#e8e8e8">v22.12.0</text>
-  <text class="m" x="69.6" y="244" font-size="18" fill="#8a8a8a">plataforma</text>
-  <text class="m" x="177.6" y="244" font-size="18" fill="#e8e8e8">android (arm64)</text>
-  <text class="m" x="69.6" y="272" font-size="18" fill="#8a8a8a">termux</text>
-  <text class="m" x="177.6" y="272" font-size="18" fill="#e8e8e8">sim</text>
-  <text class="m" x="69.6" y="300" font-size="18" fill="#8a8a8a">shell</text>
-  <text class="m" x="177.6" y="300" font-size="18" fill="#e8e8e8">bash</text>
-  <text class="m" x="69.6" y="328" font-size="18" fill="#8a8a8a">cpus</text>
-  <text class="m" x="177.6" y="328" font-size="18" fill="#e8e8e8">8</text>
-  <text class="m" x="69.6" y="356" font-size="18" fill="#8a8a8a">memória</text>
-  <text class="m" x="177.6" y="356" font-size="18" fill="#e8e8e8">7.2 GiB</text>
-  <text class="m" x="69.6" y="384" font-size="18" fill="#8a8a8a">atividade</text>
-  <text class="m" x="177.6" y="384" font-size="18" fill="#e8e8e8">3h 12m</text>
-  <line x1="0" y1="412" x2="720" y2="412" stroke="#1f1f1f"/>
-  <text class="m" x="48" y="440" font-size="14" fill="#8a8a8a">saída de exemplo</text>
+  <rect width="720" height="452" rx="10" fill="#0D0D0F"/>
+  <path d="M0 10Q0 0 10 0H710Q720 0 720 10V56H0Z" fill="#151518"/>
+  <g transform="translate(25.4 6.1) scale(0.34)">
+    <path fill="#E8E8EA" d="M31.3 40 L45.1 73.9 L60.6 49 L67.4 49 L82.9 73.9 L84.3 89 L79.4 89 L64 64.4 L48.6 89 L39.3 89 L19.5 40Z"/>
+    <path fill="#8F1D2C" d="M82.9 73.9 L96.7 40 L108.5 40 L88.7 89 L84.3 89Z"/>
+  </g>
+  <text class="m" x="76" y="33" font-size="15" fill="#85858D">~/woundinjury/experiments/javascript</text>
+  <text class="m" x="48" y="100" font-size="18" fill="#E8E8EA"><tspan fill="#85858D">$</tspan> node hello-world.js</text>
+  <text class="m" x="48" y="144" font-size="18" fill="#E8E8EA">olá, mundo.</text>
+  <text class="m" x="48" y="172" font-size="18" fill="#85858D">woundinjury — made by w.</text>
+  <text class="m" x="69.6" y="214" font-size="18" fill="#85858D">node</text>
+  <text class="m" x="199.2" y="214" font-size="18" fill="#E8E8EA">v22.12.0</text>
+  <text class="m" x="69.6" y="242" font-size="18" fill="#85858D">plataforma</text>
+  <text class="m" x="199.2" y="242" font-size="18" fill="#E8E8EA">android (arm64)</text>
+  <text class="m" x="69.6" y="270" font-size="18" fill="#85858D">termux</text>
+  <text class="m" x="199.2" y="270" font-size="18" fill="#E8E8EA">sim</text>
+  <text class="m" x="69.6" y="298" font-size="18" fill="#85858D">shell</text>
+  <text class="m" x="199.2" y="298" font-size="18" fill="#E8E8EA">bash</text>
+  <text class="m" x="69.6" y="326" font-size="18" fill="#85858D">cpus</text>
+  <text class="m" x="199.2" y="326" font-size="18" fill="#E8E8EA">8</text>
+  <text class="m" x="69.6" y="354" font-size="18" fill="#85858D">memória</text>
+  <text class="m" x="199.2" y="354" font-size="18" fill="#E8E8EA">7.2 GiB</text>
+  <text class="m" x="69.6" y="382" font-size="18" fill="#85858D">atividade</text>
+  <text class="m" x="199.2" y="382" font-size="18" fill="#E8E8EA">3h 12m</text>
+  <line x1="48" y1="408" x2="672" y2="408" stroke="#85858D" stroke-opacity="0.28"/>
+  <text class="m" x="672" y="434" font-size="14" fill="#85858D" text-anchor="end">saída de exemplo / sample output</text>
+  <rect x="0.5" y="0.5" width="719" height="451" rx="9.5" fill="none" stroke="#85858D" stroke-opacity="0.28"/>
 </svg>

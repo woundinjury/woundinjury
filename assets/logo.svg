@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" width="440" height="120" role="img" aria-labelledby="t">
-  <title id="t">woundinjury, feito por w.</title>
-  <style>
-    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
-  </style>
-  <rect width="440" height="120" fill="#0a0a0a"/>
-  <rect x="0.5" y="0.5" width="439" height="119" fill="none" stroke="#1f1f1f"/>
-  <g fill="none" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter">
-    <polyline points="28,38 46,84 64,54 82,84" stroke="#e8e8e8"/>
-    <line x1="82" y1="84" x2="100" y2="38" stroke="#b8262b"/>
-  </g>
-  <line x1="124" y1="30" x2="124" y2="90" stroke="#1f1f1f"/>
-  <text class="m" x="148" y="64" font-size="40" font-weight="600" fill="#e8e8e8" textLength="264" lengthAdjust="spacing">woundinjury</text>
-  <text class="m" x="150" y="92" font-size="18" fill="#8a8a8a">feito por <tspan fill="#b8262b">w.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="t">
+  <title id="t">woundinjury / made by w.</title>
+  <rect width="128" height="128" rx="20" fill="#0D0D0F"/>
+  <path fill="#E8E8EA" d="M31.3 40 L45.1 73.9 L60.6 49 L67.4 49 L82.9 73.9 L84.3 89 L79.4 89 L64 64.4 L48.6 89 L39.3 89 L19.5 40Z"/>
+  <path fill="#8F1D2C" d="M82.9 73.9 L96.7 40 L108.5 40 L88.7 89 L84.3 89Z"/>
+  <rect x="0.5" y="0.5" width="127" height="127" rx="19.5" fill="none" stroke="#85858D" stroke-opacity="0.28"/>
 </svg>

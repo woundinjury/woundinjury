@@ -1,45 +1,60 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="woundinjury, feito por w. Construindo coisas com calma." width="100%">
+  <img src="assets/banner.svg" alt="woundinjury / personal workspace / experiments / development / made by w." width="100%">
 </p>
 
-Espaço pessoal para experimentos, código, desenvolvimento e aprendizado contínuo.
+<p align="center">
+  Espaço pessoal para experimentos, código e aprendizado contínuo.<br>
+  <em>A personal workspace for experiments, code, and continuous learning.</em>
+</p>
 
 ## Sobre
 
-Sou **w.** e desenvolvo sob o nome **woundinjury**. Aprendo desenvolvimento de software no Android, com Termux, Bash e Node.js.
+Sou **w.** e desenvolvo sob o nome **woundinjury**. Estou aprendendo desenvolvimento de software no Android, com Termux, Bash e Node.js.
 
-Este repositório começa com experimentos pequenos e registra o que aprendo ao longo do caminho. Não apresenta experiência profissional.
+Este é um espaço pessoal para experimentos, programação, automação, projetos independentes e aprendizado contínuo. Começa pequeno e registra o que aprendo pelo caminho. Não é um portfólio profissional.
 
-## Tecnologias
+## About
 
-- **linguagem:** JavaScript
-- **executável:** Node.js
-- **shell:** Bash
-- **ambiente:** Android / Termux
+I’m **w.**, and I build under the name **woundinjury**. I’m learning software development on Android with Termux, Bash, and Node.js.
 
-## Primeiro experimento
+This is a personal space for experiments, programming, automation, independent projects, and continuous learning. It starts small and records what I learn along the way. It is not a professional portfolio.
 
-O primeiro experimento mostra informações do ambiente:
+## Tecnologias / Technologies
+
+JavaScript / Node.js / Bash / Android / Termux / Git
+
+## Experimentos / Experiments
+
+- [`hello-world.js`](experiments/javascript/hello-world.js)<br>
+  Mostra um relatório do ambiente no Node.js e no Termux.<br>
+  *Prints an environment report on Node.js and Termux.*
 
 ```sh
 node experiments/javascript/hello-world.js
 ```
 
-<img src="assets/preview.svg" alt="Terminal com o resultado de hello-world.js: versão do Node, plataforma, Termux, shell, CPUs, memória e tempo ativo." width="720">
+<p align="center">
+  <img src="assets/preview.svg" alt="Saída de exemplo de hello-world.js no terminal / Sample terminal output of hello-world.js" width="640">
+</p>
 
-O ambiente de desenvolvimento está em [docs/development.md](docs/development.md). Os próximos objetivos estão em [docs/roadmap.md](docs/roadmap.md).
+As verificações do repositório ficam em [`scripts/`](scripts/README.md). A pasta [`projects/`](projects/README.md) ainda está vazia.
 
-## Projetos
+*Repository checks live in [`scripts/`](scripts/README.md). The [`projects/`](projects/README.md) folder is still empty.*
 
-- [`hello-world.js`](experiments/javascript/hello-world.js): relatório do ambiente no Node.js e Termux.
-- [`check-repo.js`](scripts/check-repo.js): verificações locais usadas pela integração contínua.
-- [`projects/`](projects/README.md): projetos completos. Atualmente vazio.
+## Documentação / Documentation
 
-## Contato
+- [Identidade e princípios / Identity and principles](docs/about.md)
+- [Desenvolvimento / Development](docs/development.md)
+- [Próximos passos / Roadmap](docs/roadmap.md)
+- [Histórico de alterações / Changelog](CHANGELOG.md)
+- [Contribuição / Contributing](CONTRIBUTING.md)
+- [Licença / License](LICENSE)
 
-- **email:** `woundinjury@gmail.com`
-- **github:** `https://github.com/woundinjury`
+## Contato / Contact
+
+- **Email:** `woundinjury@gmail.com`
+- **GitHub:** [github.com/woundinjury](https://github.com/woundinjury)
 
 <p align="center">
-  <sub>woundinjury / feito por w. / <a href="LICENSE">MIT</a></sub>
+  <sub>woundinjury / made by w. / <a href="LICENSE">MIT License</a></sub>
 </p>

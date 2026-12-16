@@ -1,7 +1,9 @@
-# Projetos
+# Projetos / Projects
 
-Projetos concluídos ou mantidos ficam aqui, em uma pasta por projeto.
+Projetos concluídos ou mantidos ficam aqui, em uma pasta por projeto. Um experimento passa para esta pasta quando tem um propósito claro, documentação própria e será mantido.
 
-Um experimento passa para esta pasta quando tem um propósito claro, documentação própria e será mantido.
+*Completed or maintained projects live here, one folder per project. An experiment moves here once it has a clear purpose, its own documentation, and will be maintained.*
 
 Ainda não há projetos.
+
+*There are no projects yet.*

@@ -3,7 +3,7 @@
 
 /**
  * hello-world.js
- * woundinjury, feito por w.
+ * woundinjury / made by w.
  *
  * Mostra um breve relatório do ambiente em que o programa executa.
  * Foi escrito para Node.js no Android / Termux, mas funciona em qualquer
@@ -22,7 +22,7 @@ const path = require('node:path');
 
 const IDENTITY = Object.freeze({
   name: 'woundinjury',
-  signature: 'feito por w.',
+  signature: 'made by w.',
 });
 
 const HELP = [

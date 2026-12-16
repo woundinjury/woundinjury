@@ -3,7 +3,7 @@
 
 /**
  * check-repo.js
- * woundinjury, feito por w.
+ * woundinjury / made by w.
  *
  * Verificações básicas de integridade deste repositório. Sem dependências.
  *

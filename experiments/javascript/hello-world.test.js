@@ -72,7 +72,7 @@ test('render inclui a identidade e todas as linhas', () => {
     memoryBytes: 4 * 1024 ** 3,
     uptimeSeconds: 600,
   });
-  assert.match(output, /^olá, mundo\.\nwoundinjury \u2014 feito por w\./);
+  assert.match(output, /^olá, mundo\.\nwoundinjury \u2014 made by w\./);
   assert.match(output, /plataforma\s+android \(arm64\)/);
   assert.match(output, /termux\s+sim/);
   assert.match(output, /memória\s+4\.0 GiB/);

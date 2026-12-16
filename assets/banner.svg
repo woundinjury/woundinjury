@@ -1,18 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
-  <title id="t">woundinjury, feito por w.</title>
-  <desc id="d">Banner escuro com a palavra woundinjury, um corte vertical vermelho e a frase construindo coisas com calma.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-labelledby="t d">
+  <title id="t">woundinjury / made by w.</title>
+  <desc id="d">Marca w com o último traço em vermelho, o nome woundinjury e a frase personal workspace / experiments / development. The w mark with a red final stroke, the woundinjury name and a short tagline.</desc>
   <style>
     .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
-    .s{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
   </style>
-  <rect width="1200" height="300" fill="#0a0a0a"/>
-  <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#1f1f1f"/>
-  <text class="m" x="48" y="54" font-size="18" fill="#8a8a8a">~/woundinjury</text>
-  <line x1="48" y1="76" x2="1152" y2="76" stroke="#1f1f1f"/>
-  <rect x="48" y="108" width="4" height="112" fill="#b8262b"/>
-  <text class="m" x="78" y="172" font-size="76" font-weight="600" fill="#e8e8e8" textLength="502" lengthAdjust="spacing">woundinjury</text>
-  <text class="s" x="80" y="216" font-size="28" fill="#8a8a8a">construindo coisas com calma.</text>
-  <line x1="48" y1="244" x2="1152" y2="244" stroke="#1f1f1f"/>
-  <text class="m" x="48" y="276" font-size="18" fill="#8a8a8a">android / termux / bash / node.js / javascript</text>
-  <text class="m" x="1152" y="276" font-size="18" fill="#8a8a8a" text-anchor="end">feito por <tspan fill="#b8262b">w.</tspan></text>
+  <rect width="880" height="220" rx="10" fill="#0D0D0F"/>
+  <g transform="translate(38.5 11.9) scale(0.9)">
+    <path fill="#E8E8EA" d="M31.3 40 L45.1 73.9 L60.6 49 L67.4 49 L82.9 73.9 L84.3 89 L79.4 89 L64 64.4 L48.6 89 L39.3 89 L19.5 40Z"/>
+    <path fill="#8F1D2C" d="M82.9 73.9 L96.7 40 L108.5 40 L88.7 89 L84.3 89Z"/>
+  </g>
+  <text class="m" x="168" y="92" font-size="60" fill="#E8E8EA" font-weight="600" textLength="396" lengthAdjust="spacing">woundinjury</text>
+  <text class="m" x="170" y="134" font-size="21" fill="#85858D">personal workspace / experiments / development</text>
+  <text class="m" x="824" y="176" font-size="19" fill="#85858D" text-anchor="end">made by w.</text>
+  <rect x="0.5" y="0.5" width="879" height="219" rx="9.5" fill="none" stroke="#85858D" stroke-opacity="0.28"/>
 </svg>
