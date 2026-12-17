@@ -9,8 +9,9 @@
     "node": ">=18"
   },
   "scripts": {
+    "start": "node game/server.js",
     "hello": "node experiments/javascript/hello-world.js",
-    "test": "node --test experiments/javascript/hello-world.test.js experiments/bash/backup.test.js",
+    "test": "node --test experiments/javascript/hello-world.test.js experiments/bash/backup.test.js game/logic.test.js",
     "check": "node scripts/check-repo.js"
   }
 }

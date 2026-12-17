@@ -9,6 +9,7 @@ Este projeto usa o formato de [Keep a Changelog](https://keepachangelog.com/pt-B
 ### Adicionado
 
 - Experimento em Bash: `backup.sh`, com testes.
+- Jogo Guardião do Terminal em `game/`.
 
 ### Alterado
 
@@ -25,6 +26,7 @@ Este projeto usa o formato de [Keep a Changelog](https://keepachangelog.com/pt-B
 ### Added
 
 - Bash experiment: `backup.sh`, with tests.
+- Guardião do Terminal game in `game/`.
 
 ### Changed
 

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardião do Terminal</title>
+<style>
+body{margin:0;background:#0D0D0F;color:#E8E8EA;font:14px ui-monospace,monospace;text-align:center}
+canvas{width:min(100vw,360px,70vh);background:#151518;touch-action:none;margin:8px auto;display:block}
+button{font:inherit;color:inherit;background:#151518;border:1px solid #85858D;padding:8px 16px}
+p,footer{color:#85858D;margin:8px}
+</style>
+<h1>Guardião do Terminal</h1>
+<div id="hud"></div>
+<canvas id="c" width="360" height="480" aria-label="Área do jogo / Game area"></canvas>
+<button id="btn">Pausar / Pause</button>
+<p>← → ou arraste para mover; espaço ou toque para lançar e pausar.<br>← → or drag to move; space or tap to launch and pause.</p>
+<footer>made by w.</footer>
+<script src="logic.js"></script>
+<script>
+'use strict';
+const ctx = document.getElementById('c').getContext('2d');
+const canvas = ctx.canvas, hud = document.getElementById('hud'), keys = {};
+let s = newGame(), last = 0, acc = 0, best = 0;
+try { best = Number(localStorage.getItem('best')) || 0; } catch {}
+
+function action() {
+  if (s.status === 'over') s = newGame();
+  else if (s.status === 'ready') launch(s);
+  else s.status = s.status === 'paused' ? 'play' : 'paused';
+}
+addEventListener('keydown', (e) => {
+  keys[e.key] = true;
+  if (e.key === ' ') { e.preventDefault(); if (!e.repeat) action(); }
+});
+addEventListener('keyup', (e) => { keys[e.key] = false; });
+const drag = (e) => { const r = canvas.getBoundingClientRect(); move(s, (e.clientX - r.left) * W / r.width); };
+canvas.addEventListener('pointermove', drag);
+canvas.addEventListener('pointerdown', (e) => { drag(e); if (s.status !== 'play') action(); });
+document.getElementById('btn').onclick = (e) => { action(); e.target.blur(); };
+
+function box(color, x, y, w, h) { ctx.fillStyle = color; ctx.fillRect(x, y, w, h); }
+function frame(t) {
+  acc += Math.min((t - last) / 1000, 0.05);
+  last = t;
+  for (; acc >= 1 / 120; acc -= 1 / 120) {
+    const dir = (keys.ArrowRight ? 1 : 0) - (keys.ArrowLeft ? 1 : 0);
+    if (dir) move(s, s.paddle.x + dir * 3);
+    step(s, 1 / 120);
+  }
+  if (s.score > best) {
+    best = s.score;
+    try { localStorage.setItem('best', best); } catch {}
+  }
+  ctx.clearRect(0, 0, W, H);
+  for (const k of s.bricks) box(k.power ? '#8F1D2C' : '#85858D', k.x, k.y, k.w, k.h);
+  box('#E8E8EA', s.paddle.x - s.paddle.w / 2, PY, s.paddle.w, 8);
+  box('#E8E8EA', s.ball.x - R, s.ball.y - R, R * 2, R * 2);
+  ctx.fillStyle = '#E8E8EA';
+  ctx.textAlign = 'center';
+  ctx.font = '14px monospace';
+  for (const d of s.drops) ctx.fillText(d.type === 'life' ? '+1' : '↔', d.x, d.y);
+  const msg = { ready: 'Toque para lançar / Tap to launch', paused: 'Pausado / Paused', over: 'Fim de jogo / Game over' }[s.status];
+  if (msg) ctx.fillText(msg, W / 2, 300);
+  if (s.badge) ctx.fillText('★ ' + s.badge, W / 2, 330);
+  hud.textContent = `Pontos/Score ${s.score} · Vidas/Lives ${s.lives} · Nível/Level ${s.level} · Recorde/Best ${best}`;
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame((t) => { last = t; frame(t); });
+</script>

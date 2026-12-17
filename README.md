@@ -45,6 +45,10 @@ As verificações do repositório ficam em [`scripts/`](scripts/README.md). A pa
 
 *Repository checks live in [`scripts/`](scripts/README.md). The [`projects/`](projects/README.md) folder is still empty.*
 
+## Jogo / Game
+
+[Guardião do Terminal](game/README.md): `npm start`
+
 ## Documentação / Documentation
 
 - [Identidade e princípios / Identity and principles](docs/about.md)

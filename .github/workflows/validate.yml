@@ -6,6 +6,7 @@ on:
     paths:
       - '**/*.js'
       - '**/*.sh'
+      - '**/*.html'
       - '**/*.md'
       - '**/*.svg'
       - 'package.json'
@@ -17,6 +18,7 @@ on:
     paths:
       - '**/*.js'
       - '**/*.sh'
+      - '**/*.html'
       - '**/*.md'
       - '**/*.svg'
       - 'package.json'
