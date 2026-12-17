@@ -41,9 +41,9 @@ bash experiments/bash/backup.sh PASTA DESTINO
   <img src="assets/preview.svg" alt="Saída de exemplo de hello-world.js no terminal / Sample terminal output of hello-world.js" width="640">
 </p>
 
-As verificações do repositório ficam em [`scripts/`](scripts/README.md). A pasta [`projects/`](projects/README.md) ainda está vazia.
+As verificações do repositório ficam em [`scripts/`](scripts/README.md). Em `projects/`: [Guardião do Terminal](projects/terminal-guardian/README.md), jogo com missões e automações locais.
 
-*Repository checks live in [`scripts/`](scripts/README.md). The [`projects/`](projects/README.md) folder is still empty.*
+*Repository checks live in [`scripts/`](scripts/README.md). In `projects/`: [Terminal Guardian](projects/terminal-guardian/README.md), a game with missions and local automations.*
 
 ## Jogo / Game
 

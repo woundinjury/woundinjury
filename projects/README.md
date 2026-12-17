@@ -4,6 +4,4 @@ Projetos concluídos ou mantidos ficam aqui, em uma pasta por projeto. Um experi
 
 *Completed or maintained projects live here, one folder per project. An experiment moves here once it has a clear purpose, its own documentation, and will be maintained.*
 
-Ainda não há projetos.
-
-*There are no projects yet.*
+- [Guardião do Terminal / Terminal Guardian](terminal-guardian/README.md)

@@ -1,0 +1,11 @@
+{
+  "name": "terminal-guardian",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/game.test.js test/core.test.js",
+    "check": "node --check server.js && node --check public/logic.js && node --check public/core.js && node --check public/app.js"
+  }
+}

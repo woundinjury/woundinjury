@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal Guardian</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0 auto;max-width:720px;padding:12px;background:#0D0D0F;color:#E8E8EA;font:15px system-ui,sans-serif}
+h1,nav,.log,pre{font-family:ui-monospace,monospace}h1{font-size:20px;margin:0}
+small,footer{color:#85858D}
+nav{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}
+button,.file{font:inherit;color:inherit;background:#151518;border:1px solid #303036;border-radius:6px;padding:8px 12px}
+button[aria-current]{border-color:#8F1D2C}:focus-visible{outline:2px solid #E8E8EA}
+.card{background:#19191D;border:1px solid #303036;border-radius:8px;padding:12px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.grid .card{margin:0}
+progress{width:100%;accent-color:#8F1D2C}pre{white-space:pre-wrap}
+canvas{display:block;width:min(100%,360px,60vh);margin:auto;background:#151518;touch-action:none}
+</style>
+<header><h1>TERMINAL GUARDIAN</h1><small id="status"></small></header>
+<nav id="nav"></nav>
+<section id="arcade" hidden><div id="hud"></div><canvas id="c" width="360" height="480" aria-label="Core Defense"></canvas>
+<button id="pause"></button> <button id="restart"></button></section>
+<main id="view" aria-live="polite"></main>
+<footer><p>woundinjury / made by w.</p></footer>
+<script src="logic.js"></script><script src="core.js"></script><script src="app.js"></script>
+</html>
