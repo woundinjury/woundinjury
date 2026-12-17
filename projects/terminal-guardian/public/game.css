@@ -1,0 +1,9 @@
+.arcade-panel { animation: section-in .22s ease-out both; }
+.game-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-bottom: 15px; }
+.game-heading .eyebrow { margin: 0 0 6px; }
+.game-heading h2 { margin: 0; font-size: 20px; font-weight: 550; letter-spacing: -.04em; }
+.hud { color: var(--muted); font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; text-align: right; }
+canvas { display: block; width: min(100%, 360px, 60svh); margin: 0 auto; border: 1px solid var(--line); background: var(--surface); touch-action: none; }
+.game-controls { display: flex; width: min(100%, 360px); align-items: center; gap: 8px; margin: 10px auto 0; }
+.game-controls small { margin-left: auto; color: var(--muted); font: 9px ui-monospace, monospace; }
+@media (prefers-reduced-motion: reduce) { .arcade-panel { animation: none; } }

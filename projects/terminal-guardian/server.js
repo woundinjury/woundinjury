@@ -7,7 +7,14 @@ const { execFile } = require('node:child_process');
 
 const PORT = 8080;
 const REPO = path.resolve(__dirname, '../..');
-const FILES = { '/': 'index.html', '/logic.js': 'logic.js', '/core.js': 'core.js', '/app.js': 'app.js' };
+const FILES = {
+  '/': 'index.html',
+  '/logic.js': 'logic.js',
+  '/core.js': 'core.js',
+  '/app.js': 'app.js',
+  '/menu.css': 'menu.css',
+  '/game.css': 'game.css'
+};
 
 function send(res, code, body = '', type = 'text/plain') {
   res.writeHead(code, { 'Content-Type': `${type}; charset=utf-8`, 'X-Content-Type-Options': 'nosniff' });
@@ -31,6 +38,7 @@ http.createServer((req, res) => {
   const file = FILES[req.url];
   fs.readFile(path.join(__dirname, 'public', file), (error, data) => {
     if (error) return send(res, 500);
-    send(res, 200, data, file.endsWith('.js') ? 'text/javascript' : 'text/html');
+    const type = file.endsWith('.js') ? 'text/javascript' : file.endsWith('.css') ? 'text/css' : 'text/html';
+    send(res, 200, data, type);
   });
 }).listen(PORT, '127.0.0.1', () => console.log(`http://localhost:${PORT}`));
