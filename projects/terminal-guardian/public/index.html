@@ -2,25 +2,62 @@
 <html lang="pt-BR">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Terminal Guardian</title>
-<style>
-*{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0 auto;max-width:720px;padding:12px;background:#0D0D0F;color:#E8E8EA;font:15px system-ui,sans-serif}
-h1,nav,.log,pre{font-family:ui-monospace,monospace}h1{font-size:20px;margin:0}
-small,footer{color:#85858D}
-nav{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}
-button,.file{font:inherit;color:inherit;background:#151518;border:1px solid #303036;border-radius:6px;padding:8px 12px}
-button[aria-current]{border-color:#8F1D2C}:focus-visible{outline:2px solid #E8E8EA}
-.card{background:#19191D;border:1px solid #303036;border-radius:8px;padding:12px;margin:8px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.grid .card{margin:0}
-progress{width:100%;accent-color:#8F1D2C}pre{white-space:pre-wrap}
-canvas{display:block;width:min(100%,360px,60vh);margin:auto;background:#151518;touch-action:none}
-</style>
-<header><h1>TERMINAL GUARDIAN</h1><small id="status"></small></header>
-<nav id="nav"></nav>
-<section id="arcade" hidden><div id="hud"></div><canvas id="c" width="360" height="480" aria-label="Core Defense"></canvas>
-<button id="pause"></button> <button id="restart"></button></section>
-<main id="view" aria-live="polite"></main>
-<footer><p>woundinjury / made by w.</p></footer>
-<script src="logic.js"></script><script src="core.js"></script><script src="app.js"></script>
+<meta name="theme-color" content="#0D0D0F">
+<title>Terminal Guardian — woundinjury</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/menu.css">
+<link rel="stylesheet" href="/game.css">
+<body>
+  <section id="boot" class="splash" aria-live="polite">
+    <pre class="boot-mark" aria-label="Terminal Guardian">+--------------------------+
+|  TERMINAL GUARDIAN       |
+|  CORE DEFENSE // LOCAL   |
++--------------------------+</pre>
+    <p class="boot-line">SYSTEM INITIALIZATION</p>
+    <p id="boot-status" class="muted">Checking local system…</p>
+    <span class="boot-progress" aria-hidden="true"></span>
+  </section>
+
+  <section id="welcome" class="splash welcome" hidden>
+    <p class="eyebrow">WOUNDINJURY / INDEPENDENT SOFTWARE</p>
+    <h1>TERMINAL<br>GUARDIAN</h1>
+    <p class="subtitle">ARCADE / AUTOMATION / SYSTEM</p>
+    <p class="welcome-copy">A local command center for play, progress, and tools.</p>
+    <button class="primary-button welcome-start" type="button" data-start>START <span aria-hidden="true">→</span></button>
+    <p class="signature">made by w.</p>
+  </section>
+
+  <div id="app-shell" hidden>
+    <header class="topbar">
+      <a class="wordmark" href="#menu" data-tab="menu" aria-label="Terminal Guardian main menu">
+        <span class="brand-mark" aria-hidden="true">TG</span>
+        <span><strong>TERMINAL GUARDIAN</strong><small>ARCADE / AUTOMATION / SYSTEM</small></span>
+      </a>
+      <div class="topbar-right">
+        <span id="system-status" class="system-status"><i aria-hidden="true"></i><span></span></span>
+        <span class="version">v0.1.0</span>
+      </div>
+    </header>
+    <div class="app-layout">
+      <nav id="nav" class="side-nav" aria-label="Main navigation"></nav>
+      <div class="content-column">
+        <div class="content-topline">
+          <button id="back" class="back-button" type="button" data-tab="menu" hidden><span aria-hidden="true">←</span> <span id="back-label"></span></button>
+          <p class="signature">woundinjury / made by w.</p>
+        </div>
+        <div id="notice" role="status" aria-live="polite"></div>
+        <main id="view" aria-live="polite"></main>
+        <section id="arcade" class="arcade-panel" aria-label="Core Defense" hidden>
+          <div class="game-heading"><div><p class="eyebrow">ARCADE / 01</p><h2>CORE DEFENSE</h2></div><div id="hud" class="hud"></div></div>
+          <canvas id="c" width="360" height="480" aria-label="Core Defense game area"></canvas>
+          <div class="game-controls"><button id="pause" type="button"></button>          <button id="restart" type="button"></button><small>← → / A D · SPACE</small></div>
+        </section>
+      </div>
+    </div>
+    <footer class="app-footer"><span>TERMINAL GUARDIAN</span><span>LOCAL FIRST · woundinjury / made by w.</span></footer>
+  </div>
+  <script src="logic.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
 </html>
